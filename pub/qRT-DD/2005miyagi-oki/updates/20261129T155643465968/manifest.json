@@ -11,7 +11,7 @@
   "images": [
     {
       "name": "daily_a4_overview_EN.png",
-      "sha256": "3c6f448f08b0a69be7657af133c3adeb1d9f62e3521d27456871485ca0709136"
+      "sha256": "72c8bebeb7cdece50363d6225165285a2c1a5db048be115b9da39f7c78740aaf"
     }
   ],
   "reference": {
@@ -3221,7 +3221,7 @@
   "downloads": [
     {
       "name": "daily_a4_overview_EN.pdf",
-      "sha256": "4a89ec12acad15e1fa4677ae67c02e70cc156ac4395fc2065ffcb199db150b10"
+      "sha256": "d73d7a0375344dad0c422a399234418af74485b3d494db78f53d60b85b7a8bb5"
     },
     {
       "name": "daily_a4_provenance.json",
