@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "/mnt/out/qRT-DD_space/daily/2005miyagi-oki/publication/repeater-catalogues/20261129T155643465968.out": "fc358a5903b8b40c907ab185b56fc25d659b1298f68dfe2af3eadf51299b6102",
+    "/mnt/out/qRT-DD_space/daily/2005miyagi-oki/publication/figure-inputs/20261129T155643465968/latest.out": "27ab89807cd0a2b965e32433c5ae01272e762b1bcb76b043d6dfc98256e8d88b",
+    "/mnt/out/qRT-DD_space/daily/2005miyagi-oki/publication/figure-inputs/20261129T155643465968/sections.dat": "703217ff254edb7699b9b3dd4cb3326a693056660df4a40c448a742f9fa90b43",
+    "/home/keisuke/Paper/2026/25.2005miyagi-oki/work/figure4_final_10windows_20261125/data/main2005.grd": "ef9b38ad0fdf966581f381cdf477d2114beb1f204f9101f3432e964ddec5acc9"
+  },
+  "center_start": [
+    141.4841385,
+    38.3080578
+  ],
+  "center_end": [
+    142.7226752478566,
+    38.129757007782345
+  ],
+  "width_km": 72,
+  "length_km": 110,
+  "depth_range_km": [
+    0,
+    100
+  ],
+  "section_events": 19379,
+  "section_latest": 107,
+  "total_latest": 120,
+  "paper_mm": [
+    210,
+    297
+  ],
+  "stress_drop_mpa": 10,
+  "radius_formula": "(7*M0/(16*stress_drop))**(1/3)",
+  "moment_formula": "10**(1.5*M_JMA+9.1) Nm, same as original mag2size3",
+  "slip_levels_m": [
+    0.25,
+    0.5,
+    0.8
+  ],
+  "large_event_ids": [
+    "2005081611462574",
+    "2005120222130790",
+    "2011040723324346",
+    "2021032018094483",
+    "2021050110272690"
+  ]
+}

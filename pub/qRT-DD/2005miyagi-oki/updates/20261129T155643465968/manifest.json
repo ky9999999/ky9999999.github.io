@@ -10,8 +10,8 @@
   ],
   "images": [
     {
-      "name": "map_cross_kiban_win5.jpg",
-      "sha256": "d11b84205cdeb2a2e731351f0fa7b667a9fca8fc49b3297479260cabd7d12d80"
+      "name": "daily_a4_overview_EN.png",
+      "sha256": "f342037098d1c9c7bdab6df71d7b36255bcaa300fc3f6c2f157e58ae7d3696eb"
     }
   ],
   "reference": {
@@ -3207,5 +3207,26 @@
     "catalogue_sha256": "fc358a5903b8b40c907ab185b56fc25d659b1298f68dfe2af3eadf51299b6102",
     "pair_count": 2394,
     "event_count": 21218
-  }
+  },
+  "figure_inputs": {
+    "latest.out": "27ab89807cd0a2b965e32433c5ae01272e762b1bcb76b043d6dfc98256e8d88b",
+    "sections.dat": "703217ff254edb7699b9b3dd4cb3326a693056660df4a40c448a742f9fa90b43"
+  },
+  "legacy_images": [
+    {
+      "name": "map_cross_kiban_win5.jpg",
+      "sha256": "d11b84205cdeb2a2e731351f0fa7b667a9fca8fc49b3297479260cabd7d12d80"
+    }
+  ],
+  "downloads": [
+    {
+      "name": "daily_a4_overview_EN.pdf",
+      "sha256": "50c10ce64d49e16c46dcd6c5837592f0ddd8c8a36cb14b8d7dcc1a8a4f1660b9"
+    },
+    {
+      "name": "daily_a4_provenance.json",
+      "sha256": "afb534d806d879bcab5c1905d08a36d2406690d6938b2fe8f3f9704a8886b569"
+    }
+  ],
+  "overview_version": 1
 }
