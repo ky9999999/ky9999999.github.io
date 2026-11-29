@@ -1,0 +1,12 @@
+{
+  "data_through_jst": "2026-11-27T19:23:10.810000",
+  "source_sha256": "c7cd59a67ad7d94f0adcacb07997e80e598f8c4f3743471c2b5198c48f2316ba",
+  "jma_catalogue_sha256": "ad1d756828d41188cbfc368967d191936add84804b8e21991df2dae1eff9118c",
+  "reference": "2013-01-01 <= t < 2025-01-01",
+  "region": "miyagi",
+  "mc": 2,
+  "depth_max_km": 60,
+  "positions": "JMA, not DD",
+  "partial_final_month": true,
+  "svg_sha256": "79bf49d89909fcc821bd9d3e805ce7aff7cd1332c49426ff6ea20f0617d02a22"
+}
