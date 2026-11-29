@@ -1,0 +1,43 @@
+{
+  "id": "20261129T193345599964",
+  "completed_at": "2026-11-29T19:33:45.600992+09:00",
+  "initial_reference": true,
+  "provisional": true,
+  "windows": [
+    {
+      "window": 1,
+      "selection": "rebuilt-provisional-initial-reference",
+      "relocation_sha256": "5ac8cb744fea41f4000b3fe7d7e4e40b31c4ac4c005ae37ba5a7a5b6ad2d3d48"
+    }
+  ],
+  "images": [
+    {
+      "name": "daily_a4_overview_EN.png",
+      "sha256": "08e1639712f35cdde6c6590b9b9eb918c4192b81f205b9df3bfa91b6a9e0aa23"
+    }
+  ],
+  "reference": {
+    "description": "Initial window 1 extracted from the same provisional rebuilt L2 catalogue as the latest update. CC+CT small-event anchors and CT recovery; CT-stage damping 0.14. This is the rebuilt reference, not the superseded JMA-near solution.",
+    "manifest_sha256": "4249f57592188c9a8832af5b438ba6b7401f9a17efff4624e72df8732f93b512",
+    "network_label": "Land only",
+    "figure_label": "Provisional L2 reference; large-event damping 0.14"
+  },
+  "repeaters": null,
+  "repeater_catalogue_sha256": "5ac8cb744fea41f4000b3fe7d7e4e40b31c4ac4c005ae37ba5a7a5b6ad2d3d48",
+  "figure_inputs": {
+    "latest.out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sections.dat": "703217ff254edb7699b9b3dd4cb3326a693056660df4a40c448a742f9fa90b43"
+  },
+  "legacy_images": [],
+  "downloads": [
+    {
+      "name": "daily_a4_overview_EN.pdf",
+      "sha256": "bf1bcd4cb6b5f127186b971935c688f64d1f589e0f8d66a45b47f9fafbc55e86"
+    },
+    {
+      "name": "daily_a4_provenance.json",
+      "sha256": "ec4f452a81551aea9069f0d3663ec8b87393d3f603e2a7a80b9dfc6ea4737a89"
+    }
+  ],
+  "overview_version": 2
+}
