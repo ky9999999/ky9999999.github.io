@@ -1,0 +1,33 @@
+{
+  "bin_width": 0.25,
+  "color_scale": "shared linear events per 1000",
+  "vmax": 9.929303360076258,
+  "parents": "full-history retained; period filtering for visualization only",
+  "periods": [
+    {
+      "period": "All years: 2003\u20132026",
+      "N": 22675,
+      "below_threshold_percent": 24.286659316427784,
+      "outside_plot": 0
+    },
+    {
+      "period": "Excluding 2011\u20132012",
+      "N": 12589,
+      "below_threshold_percent": 10.477400905552466,
+      "outside_plot": 0
+    },
+    {
+      "period": "2011\u20132012 only",
+      "N": 10086,
+      "below_threshold_percent": 41.522903033908385,
+      "outside_plot": 0
+    }
+  ],
+  "source_sha256": "34f70b11e6c02466501f47987b2ec37e83b754554dc01315f66c7f43a21197f6",
+  "svg_sha256": "2ab1a29dff20f4d5ae64e6a753288dfb0c77e58b41b9853691c3f4e4832bfdcc",
+  "data_through_jst": "2026-11-27T19:23:10.810000",
+  "references": [
+    "https://doi.org/10.1002/jgrb.50179",
+    "https://doi.org/10.1029/2018JB017120"
+  ]
+}
