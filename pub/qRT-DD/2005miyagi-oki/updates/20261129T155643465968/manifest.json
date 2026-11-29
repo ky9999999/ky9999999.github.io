@@ -1,0 +1,3211 @@
+{
+  "id": "20261129T155643465968",
+  "completed_at": "2026-11-29T15:56:43.466441+09:00",
+  "windows": [
+    {
+      "window": 5,
+      "relocation_sha256": "92277f4d6ac5bb79837a32e44fdb1758ee59811e87b399d2cef8b31ac405d32e",
+      "selection": "rawcc-ge-0.85_weights-mf1.0-lf0.95-lf1-0.9-lf2-0.85_snet-lf1-lf2_rdepth-v2"
+    }
+  ],
+  "images": [
+    {
+      "name": "map_cross_kiban_win5.jpg",
+      "sha256": "d11b84205cdeb2a2e731351f0fa7b667a9fca8fc49b3297479260cabd7d12d80"
+    }
+  ],
+  "reference": {
+    "description": "Archived 2026-08-13 combined cumulative DD solution; current-method rerun not claimed.",
+    "manifest_sha256": "18f9acd478905dd4988621ca99ee9b89222cf96cdb33324a6c9bf49652ba9854"
+  },
+  "repeater_catalogue_sha256": "fc358a5903b8b40c907ab185b56fc25d659b1298f68dfe2af3eadf51299b6102",
+  "repeaters": {
+    "baseline": false,
+    "new": [],
+    "historical": [
+      {
+        "id": "2010062315125290",
+        "magnitude": 3.2,
+        "longitude": 141.9061,
+        "latitude": 38.6387,
+        "depth_km": 47.221,
+        "previous_event_id": "2009050206404197",
+        "normalized_distance": 0.1093
+      },
+      {
+        "id": "2010070922475163",
+        "magnitude": 3.2,
+        "longitude": 141.8981,
+        "latitude": 38.6217,
+        "depth_km": 47.08,
+        "previous_event_id": "2008102606353594",
+        "normalized_distance": 0.276
+      },
+      {
+        "id": "2011042618305501",
+        "magnitude": 2.5,
+        "longitude": 141.69231,
+        "latitude": 38.557,
+        "depth_km": 54.141,
+        "previous_event_id": "2011041812263494",
+        "normalized_distance": 0.2004
+      },
+      {
+        "id": "2011051700321810",
+        "magnitude": 2.5,
+        "longitude": 141.69251,
+        "latitude": 38.5574,
+        "depth_km": 53.953,
+        "previous_event_id": "2011040200470012",
+        "normalized_distance": 0.2268
+      },
+      {
+        "id": "2011061022394488",
+        "magnitude": 4.4,
+        "longitude": 141.9021,
+        "latitude": 38.6199,
+        "depth_km": 47.401,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.2296
+      },
+      {
+        "id": "2011062219160236",
+        "magnitude": 3.9,
+        "longitude": 141.9081,
+        "latitude": 38.6388,
+        "depth_km": 47.795,
+        "previous_event_id": "2011060108535904",
+        "normalized_distance": 0.227
+      },
+      {
+        "id": "2011062421113594",
+        "magnitude": 2.7,
+        "longitude": 141.6987,
+        "latitude": 38.5569,
+        "depth_km": 53.881,
+        "previous_event_id": "2011051115375124",
+        "normalized_distance": 0.1533
+      },
+      {
+        "id": "2011072420481745",
+        "magnitude": 2.7,
+        "longitude": 141.59869,
+        "latitude": 38.4576,
+        "depth_km": 56.191,
+        "previous_event_id": "2011060203084499",
+        "normalized_distance": 0.199
+      },
+      {
+        "id": "2011073121400444",
+        "magnitude": 4.1,
+        "longitude": 141.9062,
+        "latitude": 38.6389,
+        "depth_km": 47.542,
+        "previous_event_id": "2011051305243662",
+        "normalized_distance": 0.3274
+      },
+      {
+        "id": "2011080819575307",
+        "magnitude": 2.8,
+        "longitude": 141.6983,
+        "latitude": 38.5564,
+        "depth_km": 54.198,
+        "previous_event_id": "2011060809301577",
+        "normalized_distance": 0.2044
+      },
+      {
+        "id": "2011080912180414",
+        "magnitude": 2.7,
+        "longitude": 141.7021,
+        "latitude": 38.5574,
+        "depth_km": 54.07,
+        "previous_event_id": "2011070904190793",
+        "normalized_distance": 0.1958
+      },
+      {
+        "id": "2011082104372448",
+        "magnitude": 4.4,
+        "longitude": 141.9012,
+        "latitude": 38.6211,
+        "depth_km": 48.076,
+        "previous_event_id": "2011050220294908",
+        "normalized_distance": 0.3419
+      },
+      {
+        "id": "2011091606230267",
+        "magnitude": 2.4,
+        "longitude": 141.6985,
+        "latitude": 38.557,
+        "depth_km": 53.958,
+        "previous_event_id": "2011053001511667",
+        "normalized_distance": 0.3405
+      },
+      {
+        "id": "2011092322085937",
+        "magnitude": 3.8,
+        "longitude": 141.9064,
+        "latitude": 38.6383,
+        "depth_km": 47.535,
+        "previous_event_id": "2011073121400444",
+        "normalized_distance": 0.1267
+      },
+      {
+        "id": "2011093016241027",
+        "magnitude": 2.5,
+        "longitude": 141.6922,
+        "latitude": 38.5571,
+        "depth_km": 54.114,
+        "previous_event_id": "2011041812263494",
+        "normalized_distance": 0.1393
+      },
+      {
+        "id": "2011100918174201",
+        "magnitude": 2.7,
+        "longitude": 141.59891,
+        "latitude": 38.4578,
+        "depth_km": 56.214,
+        "previous_event_id": "2011072420481745",
+        "normalized_distance": 0.2934
+      },
+      {
+        "id": "2011102506372700",
+        "magnitude": 4.1,
+        "longitude": 141.907,
+        "latitude": 38.6383,
+        "depth_km": 47.875,
+        "previous_event_id": "2011060108535904",
+        "normalized_distance": 0.0694
+      },
+      {
+        "id": "2011102512225214",
+        "magnitude": 2.7,
+        "longitude": 141.6982,
+        "latitude": 38.5568,
+        "depth_km": 54.064,
+        "previous_event_id": "2011100100225892",
+        "normalized_distance": 0.3111
+      },
+      {
+        "id": "2011110923454817",
+        "magnitude": 2.7,
+        "longitude": 141.6922,
+        "latitude": 38.5568,
+        "depth_km": 54.287,
+        "previous_event_id": "2011060817481865",
+        "normalized_distance": 0.2959
+      },
+      {
+        "id": "2011112807253769",
+        "magnitude": 3.8,
+        "longitude": 141.90581,
+        "latitude": 38.6385,
+        "depth_km": 47.657,
+        "previous_event_id": "2011073121400444",
+        "normalized_distance": 0.2352
+      },
+      {
+        "id": "2011123119290209",
+        "magnitude": 3.8,
+        "longitude": 141.9054,
+        "latitude": 38.6385,
+        "depth_km": 47.542,
+        "previous_event_id": "2011073121400444",
+        "normalized_distance": 0.1528
+      },
+      {
+        "id": "2012010408134838",
+        "magnitude": 2.8,
+        "longitude": 141.698,
+        "latitude": 38.5569,
+        "depth_km": 54.09,
+        "previous_event_id": "2011102512225214",
+        "normalized_distance": 0.2455
+      },
+      {
+        "id": "2012011817554016",
+        "magnitude": 4.3,
+        "longitude": 141.9039,
+        "latitude": 38.6207,
+        "depth_km": 47.939,
+        "previous_event_id": "2011082104372448",
+        "normalized_distance": 0.3232
+      },
+      {
+        "id": "2012020521445841",
+        "magnitude": 3.9,
+        "longitude": 141.9068,
+        "latitude": 38.6383,
+        "depth_km": 47.418,
+        "previous_event_id": "2011051305243662",
+        "normalized_distance": 0.1377
+      },
+      {
+        "id": "2012022406244021",
+        "magnitude": 2.5,
+        "longitude": 141.6922,
+        "latitude": 38.5571,
+        "depth_km": 54.171,
+        "previous_event_id": "2012021020064033",
+        "normalized_distance": 0.1879
+      },
+      {
+        "id": "2012030316545385",
+        "magnitude": 2.9,
+        "longitude": 141.9057,
+        "latitude": 38.6193,
+        "depth_km": 46.958,
+        "previous_event_id": "2011061814432308",
+        "normalized_distance": 0.3057
+      },
+      {
+        "id": "2012031422280939",
+        "magnitude": 3.9,
+        "longitude": 141.90669,
+        "latitude": 38.6382,
+        "depth_km": 47.617,
+        "previous_event_id": "2011092322085937",
+        "normalized_distance": 0.1807
+      },
+      {
+        "id": "2012032203250496",
+        "magnitude": 4.0,
+        "longitude": 141.9003,
+        "latitude": 38.6208,
+        "depth_km": 47.57,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.1835
+      },
+      {
+        "id": "2012032409060760",
+        "magnitude": 3.0,
+        "longitude": 141.9061,
+        "latitude": 38.6194,
+        "depth_km": 46.859,
+        "previous_event_id": "2011092801112563",
+        "normalized_distance": 0.1883
+      },
+      {
+        "id": "2012032716090263",
+        "magnitude": 2.9,
+        "longitude": 141.698,
+        "latitude": 38.5569,
+        "depth_km": 54.117,
+        "previous_event_id": "2012010408134838",
+        "normalized_distance": 0.1783
+      },
+      {
+        "id": "2012033011295274",
+        "magnitude": 2.5,
+        "longitude": 141.692,
+        "latitude": 38.5568,
+        "depth_km": 54.285,
+        "previous_event_id": "2011110923454817",
+        "normalized_distance": 0.1521
+      },
+      {
+        "id": "2012041303020624",
+        "magnitude": 2.7,
+        "longitude": 141.70039,
+        "latitude": 38.5555,
+        "depth_km": 53.939,
+        "previous_event_id": "2012011321151784",
+        "normalized_distance": 0.314
+      },
+      {
+        "id": "2012041822194653",
+        "magnitude": 2.5,
+        "longitude": 141.6924,
+        "latitude": 38.557,
+        "depth_km": 54.1,
+        "previous_event_id": "2011093016241027",
+        "normalized_distance": 0.2445
+      },
+      {
+        "id": "2012050207074949",
+        "magnitude": 3.6,
+        "longitude": 141.9064,
+        "latitude": 38.6382,
+        "depth_km": 47.403,
+        "previous_event_id": "2011051305243662",
+        "normalized_distance": 0.2282
+      },
+      {
+        "id": "2012052303272251",
+        "magnitude": 2.8,
+        "longitude": 141.698,
+        "latitude": 38.5564,
+        "depth_km": 54.279,
+        "previous_event_id": "2012022605415960",
+        "normalized_distance": 0.1501
+      },
+      {
+        "id": "2012052322383482",
+        "magnitude": 2.5,
+        "longitude": 141.69251,
+        "latitude": 38.5569,
+        "depth_km": 54.292,
+        "previous_event_id": "2011110923454817",
+        "normalized_distance": 0.256
+      },
+      {
+        "id": "2012052415333720",
+        "magnitude": 2.6,
+        "longitude": 141.7002,
+        "latitude": 38.5552,
+        "depth_km": 53.991,
+        "previous_event_id": "2012022620002767",
+        "normalized_distance": 0.2592
+      },
+      {
+        "id": "2012052821390923",
+        "magnitude": 2.7,
+        "longitude": 141.705,
+        "latitude": 38.5563,
+        "depth_km": 53.664,
+        "previous_event_id": "2011121205434047",
+        "normalized_distance": 0.3249
+      },
+      {
+        "id": "2012061207151193",
+        "magnitude": 3.8,
+        "longitude": 141.9068,
+        "latitude": 38.6383,
+        "depth_km": 47.579,
+        "previous_event_id": "2012031422280939",
+        "normalized_distance": 0.0852
+      },
+      {
+        "id": "2012061210195720",
+        "magnitude": 2.6,
+        "longitude": 141.5988,
+        "latitude": 38.4578,
+        "depth_km": 56.167,
+        "previous_event_id": "2011072420481745",
+        "normalized_distance": 0.2857
+      },
+      {
+        "id": "2012062904124061",
+        "magnitude": 2.8,
+        "longitude": 141.6984,
+        "latitude": 38.5566,
+        "depth_km": 54.114,
+        "previous_event_id": "2011100100225892",
+        "normalized_distance": 0.2397
+      },
+      {
+        "id": "2012072217203423",
+        "magnitude": 4.3,
+        "longitude": 141.90109,
+        "latitude": 38.6204,
+        "depth_km": 47.522,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.134
+      },
+      {
+        "id": "2012080505053041",
+        "magnitude": 3.8,
+        "longitude": 141.90581,
+        "latitude": 38.6385,
+        "depth_km": 47.593,
+        "previous_event_id": "2011123119290209",
+        "normalized_distance": 0.138
+      },
+      {
+        "id": "2012081003505650",
+        "magnitude": 2.9,
+        "longitude": 141.6983,
+        "latitude": 38.5563,
+        "depth_km": 54.237,
+        "previous_event_id": "2012022605415960",
+        "normalized_distance": 0.2514
+      },
+      {
+        "id": "2012081801555177",
+        "magnitude": 2.6,
+        "longitude": 141.70061,
+        "latitude": 38.5554,
+        "depth_km": 53.991,
+        "previous_event_id": "2011062022094718",
+        "normalized_distance": 0.2185
+      },
+      {
+        "id": "2012082319451459",
+        "magnitude": 2.5,
+        "longitude": 141.6926,
+        "latitude": 38.5567,
+        "depth_km": 54.361,
+        "previous_event_id": "2011071306521963",
+        "normalized_distance": 0.1807
+      },
+      {
+        "id": "2012090516550946",
+        "magnitude": 2.7,
+        "longitude": 141.70441,
+        "latitude": 38.5562,
+        "depth_km": 53.758,
+        "previous_event_id": "2012041423053255",
+        "normalized_distance": 0.1365
+      },
+      {
+        "id": "2012090916581921",
+        "magnitude": 3.9,
+        "longitude": 141.9017,
+        "latitude": 38.6197,
+        "depth_km": 47.277,
+        "previous_event_id": "2011120217584565",
+        "normalized_distance": 0.2699
+      },
+      {
+        "id": "2012091212522322",
+        "magnitude": 2.7,
+        "longitude": 141.6984,
+        "latitude": 38.5568,
+        "depth_km": 53.985,
+        "previous_event_id": "2011091606230267",
+        "normalized_distance": 0.3329
+      },
+      {
+        "id": "2012092504234546",
+        "magnitude": 2.6,
+        "longitude": 141.7001,
+        "latitude": 38.5558,
+        "depth_km": 53.939,
+        "previous_event_id": "2012041303020624",
+        "normalized_distance": 0.3478
+      },
+      {
+        "id": "2012092505160416",
+        "magnitude": 3.8,
+        "longitude": 141.90581,
+        "latitude": 38.6382,
+        "depth_km": 47.551,
+        "previous_event_id": "2011123119290209",
+        "normalized_distance": 0.1105
+      },
+      {
+        "id": "2012101600093525",
+        "magnitude": 2.8,
+        "longitude": 141.6984,
+        "latitude": 38.5565,
+        "depth_km": 54.198,
+        "previous_event_id": "2011080819575307",
+        "normalized_distance": 0.0941
+      },
+      {
+        "id": "2012101918452194",
+        "magnitude": 2.6,
+        "longitude": 141.7048,
+        "latitude": 38.5562,
+        "depth_km": 53.737,
+        "previous_event_id": "2011100302553216",
+        "normalized_distance": 0.2708
+      },
+      {
+        "id": "2012111115031361",
+        "magnitude": 3.8,
+        "longitude": 141.905,
+        "latitude": 38.6386,
+        "depth_km": 47.433,
+        "previous_event_id": "2011123119290209",
+        "normalized_distance": 0.2544
+      },
+      {
+        "id": "2012112509152245",
+        "magnitude": 2.6,
+        "longitude": 141.5985,
+        "latitude": 38.4575,
+        "depth_km": 56.301,
+        "previous_event_id": "2012032423094952",
+        "normalized_distance": 0.2546
+      },
+      {
+        "id": "2012112907003042",
+        "magnitude": 2.9,
+        "longitude": 141.6983,
+        "latitude": 38.5569,
+        "depth_km": 54.032,
+        "previous_event_id": "2011102512225214",
+        "normalized_distance": 0.2446
+      },
+      {
+        "id": "2012120313140652",
+        "magnitude": 4.0,
+        "longitude": 141.8987,
+        "latitude": 38.621,
+        "depth_km": 47.532,
+        "previous_event_id": "2012032203250496",
+        "normalized_distance": 0.2568
+      },
+      {
+        "id": "2012122001593762",
+        "magnitude": 2.7,
+        "longitude": 141.7048,
+        "latitude": 38.5563,
+        "depth_km": 53.639,
+        "previous_event_id": "2011121205434047",
+        "normalized_distance": 0.1871
+      },
+      {
+        "id": "2012122705074915",
+        "magnitude": 3.6,
+        "longitude": 141.9048,
+        "latitude": 38.6386,
+        "depth_km": 47.389,
+        "previous_event_id": "2012111115031361",
+        "normalized_distance": 0.1167
+      },
+      {
+        "id": "2013011200550559",
+        "magnitude": 2.7,
+        "longitude": 141.7003,
+        "latitude": 38.5558,
+        "depth_km": 53.876,
+        "previous_event_id": "2012111306090277",
+        "normalized_distance": 0.1415
+      },
+      {
+        "id": "2013011605342906",
+        "magnitude": 2.8,
+        "longitude": 141.6983,
+        "latitude": 38.557,
+        "depth_km": 53.877,
+        "previous_event_id": "2011051115375124",
+        "normalized_distance": 0.2576
+      },
+      {
+        "id": "2013020118410029",
+        "magnitude": 2.6,
+        "longitude": 141.7048,
+        "latitude": 38.5564,
+        "depth_km": 53.598,
+        "previous_event_id": "2011051705521379",
+        "normalized_distance": 0.2826
+      },
+      {
+        "id": "2013021212201616",
+        "magnitude": 3.8,
+        "longitude": 141.90469,
+        "latitude": 38.6386,
+        "depth_km": 47.418,
+        "previous_event_id": "2012111115031361",
+        "normalized_distance": 0.0674
+      },
+      {
+        "id": "2013021911194703",
+        "magnitude": 2.7,
+        "longitude": 141.6982,
+        "latitude": 38.5567,
+        "depth_km": 54.116,
+        "previous_event_id": "2012062904124061",
+        "normalized_distance": 0.1546
+      },
+      {
+        "id": "2013030718175868",
+        "magnitude": 3.7,
+        "longitude": 141.8994,
+        "latitude": 38.6201,
+        "depth_km": 47.324,
+        "previous_event_id": "2012060303464697",
+        "normalized_distance": 0.1075
+      },
+      {
+        "id": "2013031302593898",
+        "magnitude": 2.5,
+        "longitude": 141.7047,
+        "latitude": 38.5563,
+        "depth_km": 53.706,
+        "previous_event_id": "2011100302553216",
+        "normalized_distance": 0.2186
+      },
+      {
+        "id": "2013032214390507",
+        "magnitude": 2.9,
+        "longitude": 141.9064,
+        "latitude": 38.6193,
+        "depth_km": 46.478,
+        "previous_event_id": "2011101908434500",
+        "normalized_distance": 0.2883
+      },
+      {
+        "id": "2013033105040119",
+        "magnitude": 2.9,
+        "longitude": 141.69881,
+        "latitude": 38.5569,
+        "depth_km": 54.017,
+        "previous_event_id": "2012112907003042",
+        "normalized_distance": 0.2889
+      },
+      {
+        "id": "2013040613380334",
+        "magnitude": 2.7,
+        "longitude": 141.69251,
+        "latitude": 38.5571,
+        "depth_km": 54.091,
+        "previous_event_id": "2012041822194653",
+        "normalized_distance": 0.1477
+      },
+      {
+        "id": "2013042104415261",
+        "magnitude": 3.7,
+        "longitude": 141.9059,
+        "latitude": 38.6385,
+        "depth_km": 47.408,
+        "previous_event_id": "2012050207074949",
+        "normalized_distance": 0.1455
+      },
+      {
+        "id": "2013050923305667",
+        "magnitude": 2.8,
+        "longitude": 141.6978,
+        "latitude": 38.5571,
+        "depth_km": 54.057,
+        "previous_event_id": "2012010408134838",
+        "normalized_distance": 0.3023
+      },
+      {
+        "id": "2013052205393819",
+        "magnitude": 2.5,
+        "longitude": 141.6927,
+        "latitude": 38.5571,
+        "depth_km": 54.133,
+        "previous_event_id": "2012120802511373",
+        "normalized_distance": 0.3419
+      },
+      {
+        "id": "2013061115274032",
+        "magnitude": 2.1,
+        "longitude": 141.69209,
+        "latitude": 38.5575,
+        "depth_km": 53.948,
+        "previous_event_id": "2011101018415572",
+        "normalized_distance": 0.3126
+      },
+      {
+        "id": "2013062223185503",
+        "magnitude": 2.8,
+        "longitude": 141.6984,
+        "latitude": 38.5571,
+        "depth_km": 53.794,
+        "previous_event_id": "2012012604145374",
+        "normalized_distance": 0.1584
+      },
+      {
+        "id": "2013062323182168",
+        "magnitude": 2.6,
+        "longitude": 141.7001,
+        "latitude": 38.5558,
+        "depth_km": 53.93,
+        "previous_event_id": "2012092504234546",
+        "normalized_distance": 0.0794
+      },
+      {
+        "id": "2013062521110028",
+        "magnitude": 3.7,
+        "longitude": 141.9054,
+        "latitude": 38.6387,
+        "depth_km": 47.432,
+        "previous_event_id": "2012111115031361",
+        "normalized_distance": 0.0847
+      },
+      {
+        "id": "2013070115494013",
+        "magnitude": 2.7,
+        "longitude": 141.7045,
+        "latitude": 38.5566,
+        "depth_km": 53.68,
+        "previous_event_id": "2011121205434047",
+        "normalized_distance": 0.3461
+      },
+      {
+        "id": "2013070401362621",
+        "magnitude": 2.5,
+        "longitude": 141.69231,
+        "latitude": 38.5573,
+        "depth_km": 54.234,
+        "previous_event_id": "2012050602201676",
+        "normalized_distance": 0.2507
+      },
+      {
+        "id": "2013072902195935",
+        "magnitude": 2.6,
+        "longitude": 141.59891,
+        "latitude": 38.4578,
+        "depth_km": 56.158,
+        "previous_event_id": "2012061210195720",
+        "normalized_distance": 0.1141
+      },
+      {
+        "id": "2013080815311437",
+        "magnitude": 2.8,
+        "longitude": 141.6982,
+        "latitude": 38.5569,
+        "depth_km": 54.025,
+        "previous_event_id": "2012112907003042",
+        "normalized_distance": 0.0768
+      },
+      {
+        "id": "2013082117594434",
+        "magnitude": 3.5,
+        "longitude": 141.9039,
+        "latitude": 38.6389,
+        "depth_km": 47.383,
+        "previous_event_id": "2013021212201616",
+        "normalized_distance": 0.2184
+      },
+      {
+        "id": "2013090216471370",
+        "magnitude": 2.5,
+        "longitude": 141.69231,
+        "latitude": 38.5573,
+        "depth_km": 54.134,
+        "previous_event_id": "2013030206060223",
+        "normalized_distance": 0.2411
+      },
+      {
+        "id": "2013092219584993",
+        "magnitude": 2.5,
+        "longitude": 141.69991,
+        "latitude": 38.556,
+        "depth_km": 53.897,
+        "previous_event_id": "2013030802353306",
+        "normalized_distance": 0.2298
+      },
+      {
+        "id": "2013100407205503",
+        "magnitude": 2.7,
+        "longitude": 141.90379,
+        "latitude": 38.6203,
+        "depth_km": 46.833,
+        "previous_event_id": "2011080522493677",
+        "normalized_distance": 0.3386
+      },
+      {
+        "id": "2013100823312782",
+        "magnitude": 2.9,
+        "longitude": 141.698,
+        "latitude": 38.5572,
+        "depth_km": 54.029,
+        "previous_event_id": "2013050923305667",
+        "normalized_distance": 0.2302
+      },
+      {
+        "id": "2013100916441255",
+        "magnitude": 3.9,
+        "longitude": 141.8988,
+        "latitude": 38.6205,
+        "depth_km": 47.324,
+        "previous_event_id": "2013030718175868",
+        "normalized_distance": 0.1502
+      },
+      {
+        "id": "2013101607235403",
+        "magnitude": 3.6,
+        "longitude": 141.9046,
+        "latitude": 38.6388,
+        "depth_km": 47.426,
+        "previous_event_id": "2013021212201616",
+        "normalized_distance": 0.0619
+      },
+      {
+        "id": "2013102802041580",
+        "magnitude": 2.7,
+        "longitude": 141.7047,
+        "latitude": 38.5565,
+        "depth_km": 53.647,
+        "previous_event_id": "2011121205434047",
+        "normalized_distance": 0.0472
+      },
+      {
+        "id": "2013110611153121",
+        "magnitude": 2.7,
+        "longitude": 141.5986,
+        "latitude": 38.4579,
+        "depth_km": 56.198,
+        "previous_event_id": "2011100918174201",
+        "normalized_distance": 0.2577
+      },
+      {
+        "id": "2013120404555095",
+        "magnitude": 4.2,
+        "longitude": 141.9006,
+        "latitude": 38.621,
+        "depth_km": 47.515,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.0876
+      },
+      {
+        "id": "2013120813202020",
+        "magnitude": 2.2,
+        "longitude": 141.69279,
+        "latitude": 38.5573,
+        "depth_km": 53.999,
+        "previous_event_id": "2012031309224368",
+        "normalized_distance": 0.3103
+      },
+      {
+        "id": "2013121023300659",
+        "magnitude": 2.9,
+        "longitude": 141.6982,
+        "latitude": 38.5571,
+        "depth_km": 54.024,
+        "previous_event_id": "2013100823312782",
+        "normalized_distance": 0.1334
+      },
+      {
+        "id": "2013121506310326",
+        "magnitude": 3.6,
+        "longitude": 141.9048,
+        "latitude": 38.6388,
+        "depth_km": 47.357,
+        "previous_event_id": "2012122705074915",
+        "normalized_distance": 0.1089
+      },
+      {
+        "id": "2013122600294776",
+        "magnitude": 2.2,
+        "longitude": 141.6922,
+        "latitude": 38.5573,
+        "depth_km": 54.095,
+        "previous_event_id": "2011093016241027",
+        "normalized_distance": 0.342
+      },
+      {
+        "id": "2014010205410762",
+        "magnitude": 2.6,
+        "longitude": 141.69991,
+        "latitude": 38.5561,
+        "depth_km": 53.859,
+        "previous_event_id": "2013030802353306",
+        "normalized_distance": 0.2663
+      },
+      {
+        "id": "2014012120174415",
+        "magnitude": 2.5,
+        "longitude": 141.692,
+        "latitude": 38.5571,
+        "depth_km": 54.273,
+        "previous_event_id": "2013080222451485",
+        "normalized_distance": 0.2093
+      },
+      {
+        "id": "2014021920160232",
+        "magnitude": 2.9,
+        "longitude": 141.6984,
+        "latitude": 38.5571,
+        "depth_km": 54.003,
+        "previous_event_id": "2013121023300659",
+        "normalized_distance": 0.1696
+      },
+      {
+        "id": "2014022016134894",
+        "magnitude": 2.6,
+        "longitude": 141.70441,
+        "latitude": 38.5564,
+        "depth_km": 53.582,
+        "previous_event_id": "2013050400064339",
+        "normalized_distance": 0.1332
+      },
+      {
+        "id": "2014022212023988",
+        "magnitude": 3.7,
+        "longitude": 141.9048,
+        "latitude": 38.6388,
+        "depth_km": 47.393,
+        "previous_event_id": "2012122705074915",
+        "normalized_distance": 0.0598
+      },
+      {
+        "id": "2014022413325903",
+        "magnitude": 2.6,
+        "longitude": 141.6922,
+        "latitude": 38.5572,
+        "depth_km": 54.246,
+        "previous_event_id": "2012050602201676",
+        "normalized_distance": 0.1511
+      },
+      {
+        "id": "2014030321214152",
+        "magnitude": 3.5,
+        "longitude": 141.90041,
+        "latitude": 38.62,
+        "depth_km": 47.211,
+        "previous_event_id": "2012060303464697",
+        "normalized_distance": 0.3222
+      },
+      {
+        "id": "2014030323553368",
+        "magnitude": 2.6,
+        "longitude": 141.70061,
+        "latitude": 38.5557,
+        "depth_km": 53.88,
+        "previous_event_id": "2013011200550559",
+        "normalized_distance": 0.2416
+      },
+      {
+        "id": "2014040912563731",
+        "magnitude": 2.3,
+        "longitude": 141.69209,
+        "latitude": 38.5572,
+        "depth_km": 54.102,
+        "previous_event_id": "2013122600294776",
+        "normalized_distance": 0.2092
+      },
+      {
+        "id": "2014042604192181",
+        "magnitude": 2.6,
+        "longitude": 141.7046,
+        "latitude": 38.5566,
+        "depth_km": 53.653,
+        "previous_event_id": "2013102802041580",
+        "normalized_distance": 0.1234
+      },
+      {
+        "id": "2014042800043554",
+        "magnitude": 2.5,
+        "longitude": 141.7001,
+        "latitude": 38.5559,
+        "depth_km": 53.965,
+        "previous_event_id": "2012092504234546",
+        "normalized_distance": 0.264
+      },
+      {
+        "id": "2014050314445045",
+        "magnitude": 2.9,
+        "longitude": 141.6985,
+        "latitude": 38.557,
+        "depth_km": 54.026,
+        "previous_event_id": "2012112907003042",
+        "normalized_distance": 0.1331
+      },
+      {
+        "id": "2014051110342820",
+        "magnitude": 3.6,
+        "longitude": 141.90491,
+        "latitude": 38.6387,
+        "depth_km": 47.395,
+        "previous_event_id": "2014022212023988",
+        "normalized_distance": 0.039
+      },
+      {
+        "id": "2014052803502388",
+        "magnitude": 2.6,
+        "longitude": 141.69251,
+        "latitude": 38.5571,
+        "depth_km": 54.241,
+        "previous_event_id": "2012050602201676",
+        "normalized_distance": 0.1698
+      },
+      {
+        "id": "2014061821405989",
+        "magnitude": 4.2,
+        "longitude": 141.90179,
+        "latitude": 38.6207,
+        "depth_km": 47.558,
+        "previous_event_id": "2012072217203423",
+        "normalized_distance": 0.1031
+      },
+      {
+        "id": "2014070113285235",
+        "magnitude": 2.8,
+        "longitude": 141.6983,
+        "latitude": 38.557,
+        "depth_km": 54.018,
+        "previous_event_id": "2013121023300659",
+        "normalized_distance": 0.1021
+      },
+      {
+        "id": "2014070412593577",
+        "magnitude": 2.6,
+        "longitude": 141.6922,
+        "latitude": 38.5571,
+        "depth_km": 54.312,
+        "previous_event_id": "2013080222451485",
+        "normalized_distance": 0.3438
+      },
+      {
+        "id": "2014070616393572",
+        "magnitude": 2.7,
+        "longitude": 141.7047,
+        "latitude": 38.5565,
+        "depth_km": 53.679,
+        "previous_event_id": "2013070115494013",
+        "normalized_distance": 0.161
+      },
+      {
+        "id": "2014072622241063",
+        "magnitude": 3.9,
+        "longitude": 141.90449,
+        "latitude": 38.6387,
+        "depth_km": 47.28,
+        "previous_event_id": "2014022212023988",
+        "normalized_distance": 0.2566
+      },
+      {
+        "id": "2014080720561459",
+        "magnitude": 2.4,
+        "longitude": 141.69209,
+        "latitude": 38.5573,
+        "depth_km": 54.216,
+        "previous_event_id": "2013070401362621",
+        "normalized_distance": 0.2706
+      },
+      {
+        "id": "2014082012501014",
+        "magnitude": 2.6,
+        "longitude": 141.69991,
+        "latitude": 38.5561,
+        "depth_km": 53.869,
+        "previous_event_id": "2014010205410762",
+        "normalized_distance": 0.0882
+      },
+      {
+        "id": "2014082817123782",
+        "magnitude": 2.5,
+        "longitude": 141.7045,
+        "latitude": 38.5567,
+        "depth_km": 53.56,
+        "previous_event_id": "2013050400064339",
+        "normalized_distance": 0.31
+      },
+      {
+        "id": "2014083013483514",
+        "magnitude": 2.8,
+        "longitude": 141.6978,
+        "latitude": 38.5573,
+        "depth_km": 54.024,
+        "previous_event_id": "2013100823312782",
+        "normalized_distance": 0.1384
+      },
+      {
+        "id": "2014092814400115",
+        "magnitude": 2.4,
+        "longitude": 141.69209,
+        "latitude": 38.5571,
+        "depth_km": 54.218,
+        "previous_event_id": "2014080720561459",
+        "normalized_distance": 0.2518
+      },
+      {
+        "id": "2014102702061015",
+        "magnitude": 2.4,
+        "longitude": 141.6922,
+        "latitude": 38.5572,
+        "depth_km": 54.251,
+        "previous_event_id": "2014022413325903",
+        "normalized_distance": 0.0492
+      },
+      {
+        "id": "2014110312242738",
+        "magnitude": 3.6,
+        "longitude": 141.9055,
+        "latitude": 38.6388,
+        "depth_km": 47.331,
+        "previous_event_id": "2013121506310326",
+        "normalized_distance": 0.1848
+      },
+      {
+        "id": "2014110614282150",
+        "magnitude": 2.6,
+        "longitude": 141.70441,
+        "latitude": 38.5567,
+        "depth_km": 53.605,
+        "previous_event_id": "2013050400064339",
+        "normalized_distance": 0.3287
+      },
+      {
+        "id": "2014110715475041",
+        "magnitude": 2.8,
+        "longitude": 141.6982,
+        "latitude": 38.5572,
+        "depth_km": 53.956,
+        "previous_event_id": "2014021920160232",
+        "normalized_distance": 0.3392
+      },
+      {
+        "id": "2014120100053205",
+        "magnitude": 2.6,
+        "longitude": 141.69231,
+        "latitude": 38.5574,
+        "depth_km": 54.234,
+        "previous_event_id": "2013070401362621",
+        "normalized_distance": 0.1027
+      },
+      {
+        "id": "2014120417165122",
+        "magnitude": 2.5,
+        "longitude": 141.69991,
+        "latitude": 38.556,
+        "depth_km": 53.876,
+        "previous_event_id": "2014082012501014",
+        "normalized_distance": 0.1247
+      },
+      {
+        "id": "2015010819265500",
+        "magnitude": 2.6,
+        "longitude": 141.7045,
+        "latitude": 38.5565,
+        "depth_km": 53.683,
+        "previous_event_id": "2013070115494013",
+        "normalized_distance": 0.0948
+      },
+      {
+        "id": "2015011303243420",
+        "magnitude": 3.5,
+        "longitude": 141.9048,
+        "latitude": 38.6387,
+        "depth_km": 47.438,
+        "previous_event_id": "2012111115031361",
+        "normalized_distance": 0.0546
+      },
+      {
+        "id": "2015012302070353",
+        "magnitude": 2.5,
+        "longitude": 141.70039,
+        "latitude": 38.5558,
+        "depth_km": 53.856,
+        "previous_event_id": "2013011200550559",
+        "normalized_distance": 0.1886
+      },
+      {
+        "id": "2015012521335233",
+        "magnitude": 3.4,
+        "longitude": 141.903,
+        "latitude": 38.6203,
+        "depth_km": 47.127,
+        "previous_event_id": "2012110820072493",
+        "normalized_distance": 0.2512
+      },
+      {
+        "id": "2015020110435225",
+        "magnitude": 2.7,
+        "longitude": 141.69209,
+        "latitude": 38.5576,
+        "depth_km": 53.907,
+        "previous_event_id": "2012123113484560",
+        "normalized_distance": 0.3334
+      },
+      {
+        "id": "2015020605284297",
+        "magnitude": 4.1,
+        "longitude": 141.8996,
+        "latitude": 38.6208,
+        "depth_km": 47.367,
+        "previous_event_id": "2013100916441255",
+        "normalized_distance": 0.1534
+      },
+      {
+        "id": "2015021010255971",
+        "magnitude": 2.9,
+        "longitude": 141.698,
+        "latitude": 38.5573,
+        "depth_km": 53.892,
+        "previous_event_id": "2013011605342906",
+        "normalized_distance": 0.2976
+      },
+      {
+        "id": "2015031512543970",
+        "magnitude": 2.5,
+        "longitude": 141.7001,
+        "latitude": 38.556,
+        "depth_km": 53.886,
+        "previous_event_id": "2014120417165122",
+        "normalized_distance": 0.1972
+      },
+      {
+        "id": "2015031701370197",
+        "magnitude": 2.6,
+        "longitude": 141.692,
+        "latitude": 38.5571,
+        "depth_km": 54.125,
+        "previous_event_id": "2011093016241027",
+        "normalized_distance": 0.1907
+      },
+      {
+        "id": "2015032914481448",
+        "magnitude": 2.6,
+        "longitude": 141.59821,
+        "latitude": 38.4582,
+        "depth_km": 56.105,
+        "previous_event_id": "2014032018164818",
+        "normalized_distance": 0.1084
+      },
+      {
+        "id": "2015041204402911",
+        "magnitude": 2.6,
+        "longitude": 141.6983,
+        "latitude": 38.5569,
+        "depth_km": 53.982,
+        "previous_event_id": "2012091212522322",
+        "normalized_distance": 0.1169
+      },
+      {
+        "id": "2015041615474153",
+        "magnitude": 2.9,
+        "longitude": 141.8634,
+        "latitude": 38.3355,
+        "depth_km": 45.825,
+        "previous_event_id": "2013062007134323",
+        "normalized_distance": 0.2735
+      },
+      {
+        "id": "2015042807192570",
+        "magnitude": 2.5,
+        "longitude": 141.6926,
+        "latitude": 38.5571,
+        "depth_km": 54.138,
+        "previous_event_id": "2013052205393819",
+        "normalized_distance": 0.1043
+      },
+      {
+        "id": "2015050118552710",
+        "magnitude": 2.4,
+        "longitude": 141.7001,
+        "latitude": 38.5561,
+        "depth_km": 53.811,
+        "previous_event_id": "2014101417322583",
+        "normalized_distance": 0.2297
+      },
+      {
+        "id": "2015050318582389",
+        "magnitude": 3.6,
+        "longitude": 141.9052,
+        "latitude": 38.6387,
+        "depth_km": 47.381,
+        "previous_event_id": "2014051110342820",
+        "normalized_distance": 0.0803
+      },
+      {
+        "id": "2015061612380972",
+        "magnitude": 2.7,
+        "longitude": 141.6985,
+        "latitude": 38.5571,
+        "depth_km": 54.026,
+        "previous_event_id": "2014050314445045",
+        "normalized_distance": 0.0753
+      },
+      {
+        "id": "2015061817541425",
+        "magnitude": 2.6,
+        "longitude": 141.69189,
+        "latitude": 38.5573,
+        "depth_km": 54.253,
+        "previous_event_id": "2013102403514713",
+        "normalized_distance": 0.1669
+      },
+      {
+        "id": "2015062320243847",
+        "magnitude": 2.8,
+        "longitude": 141.90359,
+        "latitude": 38.6203,
+        "depth_km": 46.939,
+        "previous_event_id": "2013103008162953",
+        "normalized_distance": 0.293
+      },
+      {
+        "id": "2015070623181118",
+        "magnitude": 2.6,
+        "longitude": 141.7043,
+        "latitude": 38.5566,
+        "depth_km": 53.617,
+        "previous_event_id": "2014110614282150",
+        "normalized_distance": 0.1683
+      },
+      {
+        "id": "2015071914202873",
+        "magnitude": 3.4,
+        "longitude": 141.9054,
+        "latitude": 38.6388,
+        "depth_km": 47.401,
+        "previous_event_id": "2015050318582389",
+        "normalized_distance": 0.0894
+      },
+      {
+        "id": "2015082019434374",
+        "magnitude": 2.5,
+        "longitude": 141.7001,
+        "latitude": 38.5561,
+        "depth_km": 53.821,
+        "previous_event_id": "2015050118552710",
+        "normalized_distance": 0.1046
+      },
+      {
+        "id": "2015082309133870",
+        "magnitude": 2.4,
+        "longitude": 141.69209,
+        "latitude": 38.5572,
+        "depth_km": 54.141,
+        "previous_event_id": "2015031701370197",
+        "normalized_distance": 0.2093
+      },
+      {
+        "id": "2015082514574459",
+        "magnitude": 3.6,
+        "longitude": 141.899,
+        "latitude": 38.6202,
+        "depth_km": 47.188,
+        "previous_event_id": "2012060303464697",
+        "normalized_distance": 0.3419
+      },
+      {
+        "id": "2015082518204673",
+        "magnitude": 2.7,
+        "longitude": 141.698,
+        "latitude": 38.557,
+        "depth_km": 53.967,
+        "previous_event_id": "2014110715475041",
+        "normalized_distance": 0.2247
+      },
+      {
+        "id": "2015090619355176",
+        "magnitude": 2.5,
+        "longitude": 141.70441,
+        "latitude": 38.5563,
+        "depth_km": 53.69,
+        "previous_event_id": "2015010819265500",
+        "normalized_distance": 0.2263
+      },
+      {
+        "id": "2015092609474726",
+        "magnitude": 2.6,
+        "longitude": 141.5988,
+        "latitude": 38.4577,
+        "depth_km": 56.299,
+        "previous_event_id": "2014121609394535",
+        "normalized_distance": 0.2438
+      },
+      {
+        "id": "2015100308293324",
+        "magnitude": 3.8,
+        "longitude": 141.9055,
+        "latitude": 38.6383,
+        "depth_km": 47.394,
+        "previous_event_id": "2013042104415261",
+        "normalized_distance": 0.101
+      },
+      {
+        "id": "2015101813333547",
+        "magnitude": 2.2,
+        "longitude": 141.7045,
+        "latitude": 38.5568,
+        "depth_km": 53.545,
+        "previous_event_id": "2014082817123782",
+        "normalized_distance": 0.2143
+      },
+      {
+        "id": "2015102412150245",
+        "magnitude": 2.6,
+        "longitude": 141.698,
+        "latitude": 38.5571,
+        "depth_km": 53.984,
+        "previous_event_id": "2015082518204673",
+        "normalized_distance": 0.1675
+      },
+      {
+        "id": "2015102416213157",
+        "magnitude": 2.4,
+        "longitude": 141.69251,
+        "latitude": 38.5573,
+        "depth_km": 54.091,
+        "previous_event_id": "2013040613380334",
+        "normalized_distance": 0.2079
+      },
+      {
+        "id": "2015102521151558",
+        "magnitude": 2.5,
+        "longitude": 141.7,
+        "latitude": 38.5562,
+        "depth_km": 53.873,
+        "previous_event_id": "2014082012501014",
+        "normalized_distance": 0.1335
+      },
+      {
+        "id": "2015111822423424",
+        "magnitude": 4.1,
+        "longitude": 141.90021,
+        "latitude": 38.6208,
+        "depth_km": 47.422,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.0623
+      },
+      {
+        "id": "2015121320205216",
+        "magnitude": 2.5,
+        "longitude": 141.70441,
+        "latitude": 38.5567,
+        "depth_km": 53.633,
+        "previous_event_id": "2015070623181118",
+        "normalized_distance": 0.2035
+      },
+      {
+        "id": "2015122313192947",
+        "magnitude": 2.5,
+        "longitude": 141.7002,
+        "latitude": 38.556,
+        "depth_km": 53.814,
+        "previous_event_id": "2014101417322583",
+        "normalized_distance": 0.1385
+      },
+      {
+        "id": "2015122402374462",
+        "magnitude": 2.6,
+        "longitude": 141.69231,
+        "latitude": 38.5571,
+        "depth_km": 54.258,
+        "previous_event_id": "2012050602201676",
+        "normalized_distance": 0.1573
+      },
+      {
+        "id": "2016010720065843",
+        "magnitude": 2.6,
+        "longitude": 141.698,
+        "latitude": 38.557,
+        "depth_km": 54.041,
+        "previous_event_id": "2013050923305667",
+        "normalized_distance": 0.2022
+      },
+      {
+        "id": "2016011322032634",
+        "magnitude": 3.5,
+        "longitude": 141.9057,
+        "latitude": 38.6385,
+        "depth_km": 47.246,
+        "previous_event_id": "2010062315125290",
+        "normalized_distance": 0.1759
+      },
+      {
+        "id": "2016020607052184",
+        "magnitude": 2.4,
+        "longitude": 141.70419,
+        "latitude": 38.5565,
+        "depth_km": 53.58,
+        "previous_event_id": "2013050400064339",
+        "normalized_distance": 0.0959
+      },
+      {
+        "id": "2016021801251241",
+        "magnitude": 2.6,
+        "longitude": 141.6922,
+        "latitude": 38.5572,
+        "depth_km": 54.245,
+        "previous_event_id": "2014022413325903",
+        "normalized_distance": 0.0088
+      },
+      {
+        "id": "2016030405120008",
+        "magnitude": 2.5,
+        "longitude": 141.6983,
+        "latitude": 38.5572,
+        "depth_km": 53.911,
+        "previous_event_id": "2013011605342906",
+        "normalized_distance": 0.334
+      },
+      {
+        "id": "2016031701204616",
+        "magnitude": 2.5,
+        "longitude": 141.7,
+        "latitude": 38.5561,
+        "depth_km": 53.858,
+        "previous_event_id": "2014010205410762",
+        "normalized_distance": 0.0748
+      },
+      {
+        "id": "2016033013373897",
+        "magnitude": 3.4,
+        "longitude": 141.9052,
+        "latitude": 38.6386,
+        "depth_km": 47.308,
+        "previous_event_id": "2014110312242738",
+        "normalized_distance": 0.1294
+      },
+      {
+        "id": "2016041213105820",
+        "magnitude": 2.6,
+        "longitude": 141.6922,
+        "latitude": 38.5571,
+        "depth_km": 54.221,
+        "previous_event_id": "2014092814400115",
+        "normalized_distance": 0.0959
+      },
+      {
+        "id": "2016052421335250",
+        "magnitude": 2.3,
+        "longitude": 141.7046,
+        "latitude": 38.5565,
+        "depth_km": 53.599,
+        "previous_event_id": "2013020118410029",
+        "normalized_distance": 0.2105
+      },
+      {
+        "id": "2016052503005460",
+        "magnitude": 3.9,
+        "longitude": 141.8997,
+        "latitude": 38.6201,
+        "depth_km": 47.353,
+        "previous_event_id": "2013030718175868",
+        "normalized_distance": 0.0865
+      },
+      {
+        "id": "2016061012570719",
+        "magnitude": 2.8,
+        "longitude": 141.6982,
+        "latitude": 38.5569,
+        "depth_km": 54.052,
+        "previous_event_id": "2011102512225214",
+        "normalized_distance": 0.1216
+      },
+      {
+        "id": "2016061403172591",
+        "magnitude": 3.9,
+        "longitude": 141.90131,
+        "latitude": 38.6212,
+        "depth_km": 47.359,
+        "previous_event_id": "2011041207453239",
+        "normalized_distance": 0.201
+      },
+      {
+        "id": "2016061713562372",
+        "magnitude": 2.6,
+        "longitude": 141.69209,
+        "latitude": 38.5576,
+        "depth_km": 53.903,
+        "previous_event_id": "2015020110435225",
+        "normalized_distance": 0.0333
+      },
+      {
+        "id": "2016070813033746",
+        "magnitude": 3.5,
+        "longitude": 141.9057,
+        "latitude": 38.6386,
+        "depth_km": 47.302,
+        "previous_event_id": "2014110312242738",
+        "normalized_distance": 0.1194
+      },
+      {
+        "id": "2016072610200861",
+        "magnitude": 2.5,
+        "longitude": 141.7001,
+        "latitude": 38.5559,
+        "depth_km": 53.761,
+        "previous_event_id": "2014062810130109",
+        "normalized_distance": 0.2393
+      },
+      {
+        "id": "2016080410444583",
+        "magnitude": 2.6,
+        "longitude": 141.86391,
+        "latitude": 38.3358,
+        "depth_km": 45.765,
+        "previous_event_id": "2011041305020071",
+        "normalized_distance": 0.1957
+      },
+      {
+        "id": "2016080812205965",
+        "magnitude": 2.5,
+        "longitude": 141.7045,
+        "latitude": 38.5566,
+        "depth_km": 53.569,
+        "previous_event_id": "2014082817123782",
+        "normalized_distance": 0.1451
+      },
+      {
+        "id": "2016102811073545",
+        "magnitude": 2.6,
+        "longitude": 141.6915,
+        "latitude": 38.5575,
+        "depth_km": 54.187,
+        "previous_event_id": "2016082911513776",
+        "normalized_distance": 0.127
+      },
+      {
+        "id": "2016111422275972",
+        "magnitude": 2.9,
+        "longitude": 141.58569,
+        "latitude": 38.4695,
+        "depth_km": 56.838,
+        "previous_event_id": "2014030602333646",
+        "normalized_distance": 0.3158
+      },
+      {
+        "id": "2016120918035847",
+        "magnitude": 2.4,
+        "longitude": 141.6993,
+        "latitude": 38.5563,
+        "depth_km": 53.766,
+        "previous_event_id": "2016100919115740",
+        "normalized_distance": 0.2899
+      },
+      {
+        "id": "2016121513215443",
+        "magnitude": 2.4,
+        "longitude": 141.69209,
+        "latitude": 38.5575,
+        "depth_km": 54.035,
+        "previous_event_id": "2013100509232314",
+        "normalized_distance": 0.3338
+      },
+      {
+        "id": "2017012407050792",
+        "magnitude": 2.5,
+        "longitude": 141.6922,
+        "latitude": 38.5575,
+        "depth_km": 54.013,
+        "previous_event_id": "2016121513215443",
+        "normalized_distance": 0.2498
+      },
+      {
+        "id": "2017013121005728",
+        "magnitude": 2.6,
+        "longitude": 141.70441,
+        "latitude": 38.5568,
+        "depth_km": 53.531,
+        "previous_event_id": "2014082817123782",
+        "normalized_distance": 0.2981
+      },
+      {
+        "id": "2017020717440416",
+        "magnitude": 2.7,
+        "longitude": 141.6974,
+        "latitude": 38.5575,
+        "depth_km": 53.917,
+        "previous_event_id": "2016100618243733",
+        "normalized_distance": 0.2239
+      },
+      {
+        "id": "2017033023551828",
+        "magnitude": 2.6,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 54.158,
+        "previous_event_id": "2016082911513776",
+        "normalized_distance": 0.313
+      },
+      {
+        "id": "2017042705475715",
+        "magnitude": 2.5,
+        "longitude": 141.69949,
+        "latitude": 38.5563,
+        "depth_km": 53.679,
+        "previous_event_id": "2017020703203330",
+        "normalized_distance": 0.1909
+      },
+      {
+        "id": "2017050221402211",
+        "magnitude": 2.3,
+        "longitude": 141.70419,
+        "latitude": 38.5567,
+        "depth_km": 53.592,
+        "previous_event_id": "2014110614282150",
+        "normalized_distance": 0.2341
+      },
+      {
+        "id": "2017050805225101",
+        "magnitude": 2.6,
+        "longitude": 141.6974,
+        "latitude": 38.5574,
+        "depth_km": 53.946,
+        "previous_event_id": "2016100618243733",
+        "normalized_distance": 0.0641
+      },
+      {
+        "id": "2017051213351781",
+        "magnitude": 3.5,
+        "longitude": 141.9072,
+        "latitude": 38.6391,
+        "depth_km": 47.535,
+        "previous_event_id": "2012061207151193",
+        "normalized_distance": 0.271
+      },
+      {
+        "id": "2017052614311792",
+        "magnitude": 2.5,
+        "longitude": 141.692,
+        "latitude": 38.5575,
+        "depth_km": 54.13,
+        "previous_event_id": "2017033023551828",
+        "normalized_distance": 0.3067
+      },
+      {
+        "id": "2017070203531206",
+        "magnitude": 3.8,
+        "longitude": 141.9092,
+        "latitude": 38.6191,
+        "depth_km": 48.135,
+        "previous_event_id": "2016120813251221",
+        "normalized_distance": 0.2402
+      },
+      {
+        "id": "2017070717272415",
+        "magnitude": 2.8,
+        "longitude": 141.5858,
+        "latitude": 38.4695,
+        "depth_km": 56.826,
+        "previous_event_id": "2016111422275972",
+        "normalized_distance": 0.1002
+      },
+      {
+        "id": "2017071215174894",
+        "magnitude": 2.5,
+        "longitude": 141.6996,
+        "latitude": 38.5563,
+        "depth_km": 53.701,
+        "previous_event_id": "2017042705475715",
+        "normalized_distance": 0.2363
+      },
+      {
+        "id": "2017071416501622",
+        "magnitude": 2.6,
+        "longitude": 141.5983,
+        "latitude": 38.4584,
+        "depth_km": 56.041,
+        "previous_event_id": "2016061407120656",
+        "normalized_distance": 0.3089
+      },
+      {
+        "id": "2017072108540656",
+        "magnitude": 2.5,
+        "longitude": 141.6918,
+        "latitude": 38.5576,
+        "depth_km": 54.074,
+        "previous_event_id": "2013100509232314",
+        "normalized_distance": 0.2383
+      },
+      {
+        "id": "2017081223130751",
+        "magnitude": 3.4,
+        "longitude": 141.9079,
+        "latitude": 38.6394,
+        "depth_km": 47.486,
+        "previous_event_id": "2017051213351781",
+        "normalized_distance": 0.2819
+      },
+      {
+        "id": "2017091811140819",
+        "magnitude": 2.6,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 54.096,
+        "previous_event_id": "2017072108540656",
+        "normalized_distance": 0.2294
+      },
+      {
+        "id": "2017112505542905",
+        "magnitude": 3.3,
+        "longitude": 141.9057,
+        "latitude": 38.6388,
+        "depth_km": 47.431,
+        "previous_event_id": "2015071914202873",
+        "normalized_distance": 0.1486
+      },
+      {
+        "id": "2018012201372902",
+        "magnitude": 2.5,
+        "longitude": 141.69189,
+        "latitude": 38.5576,
+        "depth_km": 54.0,
+        "previous_event_id": "2017012407050792",
+        "normalized_distance": 0.3119
+      },
+      {
+        "id": "2018022709530260",
+        "magnitude": 3.6,
+        "longitude": 141.9077,
+        "latitude": 38.639,
+        "depth_km": 47.239,
+        "previous_event_id": "2017012500440892",
+        "normalized_distance": 0.2115
+      },
+      {
+        "id": "2018031611242306",
+        "magnitude": 2.5,
+        "longitude": 141.6922,
+        "latitude": 38.5575,
+        "depth_km": 53.811,
+        "previous_event_id": "2015091907251422",
+        "normalized_distance": 0.3376
+      },
+      {
+        "id": "2018060701042946",
+        "magnitude": 2.7,
+        "longitude": 141.698,
+        "latitude": 38.5575,
+        "depth_km": 53.714,
+        "previous_event_id": "2018011308243283",
+        "normalized_distance": 0.1699
+      },
+      {
+        "id": "2018062006365813",
+        "magnitude": 2.9,
+        "longitude": 141.586,
+        "latitude": 38.4697,
+        "depth_km": 56.763,
+        "previous_event_id": "2015012209433978",
+        "normalized_distance": 0.2653
+      },
+      {
+        "id": "2018062613555627",
+        "magnitude": 3.4,
+        "longitude": 141.90801,
+        "latitude": 38.6392,
+        "depth_km": 47.25,
+        "previous_event_id": "2018022709530260",
+        "normalized_distance": 0.1124
+      },
+      {
+        "id": "2018071617535043",
+        "magnitude": 2.4,
+        "longitude": 141.6922,
+        "latitude": 38.5573,
+        "depth_km": 53.976,
+        "previous_event_id": "2013111809305181",
+        "normalized_distance": 0.35
+      },
+      {
+        "id": "2018082511173437",
+        "magnitude": 2.5,
+        "longitude": 141.70039,
+        "latitude": 38.5562,
+        "depth_km": 53.373,
+        "previous_event_id": "2018060714115147",
+        "normalized_distance": 0.2937
+      },
+      {
+        "id": "2018090808160915",
+        "magnitude": 2.4,
+        "longitude": 141.6926,
+        "latitude": 38.5573,
+        "depth_km": 53.795,
+        "previous_event_id": "2012092812543295",
+        "normalized_distance": 0.1602
+      },
+      {
+        "id": "2018110623500664",
+        "magnitude": 2.5,
+        "longitude": 141.6926,
+        "latitude": 38.5575,
+        "depth_km": 53.854,
+        "previous_event_id": "2018051922482576",
+        "normalized_distance": 0.2536
+      },
+      {
+        "id": "2018112401365803",
+        "magnitude": 3.4,
+        "longitude": 141.9062,
+        "latitude": 38.6385,
+        "depth_km": 47.16,
+        "previous_event_id": "2010062315125290",
+        "normalized_distance": 0.2566
+      },
+      {
+        "id": "2019030206063008",
+        "magnitude": 3.0,
+        "longitude": 141.9055,
+        "latitude": 38.6386,
+        "depth_km": 47.01,
+        "previous_event_id": "2006010502552333",
+        "normalized_distance": 0.3267
+      },
+      {
+        "id": "2019030504090128",
+        "magnitude": 2.2,
+        "longitude": 141.69251,
+        "latitude": 38.5575,
+        "depth_km": 53.851,
+        "previous_event_id": "2018110623500664",
+        "normalized_distance": 0.0985
+      },
+      {
+        "id": "2019032717580717",
+        "magnitude": 2.7,
+        "longitude": 141.5984,
+        "latitude": 38.4584,
+        "depth_km": 56.019,
+        "previous_event_id": "2016061407120656",
+        "normalized_distance": 0.171
+      },
+      {
+        "id": "2019040121173311",
+        "magnitude": 3.9,
+        "longitude": 141.9084,
+        "latitude": 38.6197,
+        "depth_km": 47.808,
+        "previous_event_id": "2018020219445012",
+        "normalized_distance": 0.2781
+      },
+      {
+        "id": "2019050222152794",
+        "magnitude": 2.5,
+        "longitude": 141.69251,
+        "latitude": 38.5574,
+        "depth_km": 53.876,
+        "previous_event_id": "2012123113484560",
+        "normalized_distance": 0.1372
+      },
+      {
+        "id": "2019051718062787",
+        "magnitude": 2.5,
+        "longitude": 141.6998,
+        "latitude": 38.5562,
+        "depth_km": 53.666,
+        "previous_event_id": "2017042705475715",
+        "normalized_distance": 0.3126
+      },
+      {
+        "id": "2019060316451593",
+        "magnitude": 3.6,
+        "longitude": 141.90581,
+        "latitude": 38.6385,
+        "depth_km": 47.097,
+        "previous_event_id": "2018112401365803",
+        "normalized_distance": 0.2232
+      },
+      {
+        "id": "2019060423254859",
+        "magnitude": 2.6,
+        "longitude": 141.69769,
+        "latitude": 38.5575,
+        "depth_km": 53.707,
+        "previous_event_id": "2018011308243283",
+        "normalized_distance": 0.1669
+      },
+      {
+        "id": "2019081202414420",
+        "magnitude": 2.5,
+        "longitude": 141.6927,
+        "latitude": 38.5576,
+        "depth_km": 53.897,
+        "previous_event_id": "2012123113484560",
+        "normalized_distance": 0.3161
+      },
+      {
+        "id": "2019100422063351",
+        "magnitude": 3.4,
+        "longitude": 141.9064,
+        "latitude": 38.6389,
+        "depth_km": 47.354,
+        "previous_event_id": "2013042104415261",
+        "normalized_distance": 0.2403
+      },
+      {
+        "id": "2019102107533492",
+        "magnitude": 3.9,
+        "longitude": 141.9077,
+        "latitude": 38.6208,
+        "depth_km": 47.62,
+        "previous_event_id": "2011042901435233",
+        "normalized_distance": 0.3029
+      },
+      {
+        "id": "2019102609495678",
+        "magnitude": 2.6,
+        "longitude": 141.5988,
+        "latitude": 38.4584,
+        "depth_km": 55.994,
+        "previous_event_id": "2018071302584395",
+        "normalized_distance": 0.2264
+      },
+      {
+        "id": "2019120911301492",
+        "magnitude": 2.6,
+        "longitude": 141.6929,
+        "latitude": 38.5574,
+        "depth_km": 53.701,
+        "previous_event_id": "2019011609155851",
+        "normalized_distance": 0.1853
+      },
+      {
+        "id": "2019122616010392",
+        "magnitude": 2.9,
+        "longitude": 141.5864,
+        "latitude": 38.4697,
+        "depth_km": 56.664,
+        "previous_event_id": "2019030716310157",
+        "normalized_distance": 0.1589
+      },
+      {
+        "id": "2020012300505758",
+        "magnitude": 3.1,
+        "longitude": 141.9064,
+        "latitude": 38.6389,
+        "depth_km": 47.195,
+        "previous_event_id": "2010062315125290",
+        "normalized_distance": 0.2026
+      },
+      {
+        "id": "2020020320400536",
+        "magnitude": 2.4,
+        "longitude": 141.69991,
+        "latitude": 38.5564,
+        "depth_km": 53.505,
+        "previous_event_id": "2019102418374685",
+        "normalized_distance": 0.1595
+      },
+      {
+        "id": "2020021603510405",
+        "magnitude": 2.5,
+        "longitude": 141.6976,
+        "latitude": 38.5575,
+        "depth_km": 53.659,
+        "previous_event_id": "2011090507482364",
+        "normalized_distance": 0.2423
+      },
+      {
+        "id": "2020022000362301",
+        "magnitude": 2.5,
+        "longitude": 141.6924,
+        "latitude": 38.5575,
+        "depth_km": 53.89,
+        "previous_event_id": "2012123113484560",
+        "normalized_distance": 0.1026
+      },
+      {
+        "id": "2020032614001405",
+        "magnitude": 3.1,
+        "longitude": 141.90601,
+        "latitude": 38.6386,
+        "depth_km": 47.069,
+        "previous_event_id": "2018092312172240",
+        "normalized_distance": 0.2356
+      },
+      {
+        "id": "2020042213345336",
+        "magnitude": 2.4,
+        "longitude": 141.69251,
+        "latitude": 38.5575,
+        "depth_km": 53.857,
+        "previous_event_id": "2019030504090128",
+        "normalized_distance": 0.0742
+      },
+      {
+        "id": "2020050711352176",
+        "magnitude": 2.5,
+        "longitude": 141.7,
+        "latitude": 38.5562,
+        "depth_km": 53.474,
+        "previous_event_id": "2019020610131673",
+        "normalized_distance": 0.2192
+      },
+      {
+        "id": "2020052902461104",
+        "magnitude": 3.8,
+        "longitude": 141.9077,
+        "latitude": 38.6186,
+        "depth_km": 47.718,
+        "previous_event_id": "2018081619440959",
+        "normalized_distance": 0.3154
+      },
+      {
+        "id": "2020061710132895",
+        "magnitude": 2.4,
+        "longitude": 141.6917,
+        "latitude": 38.5575,
+        "depth_km": 54.01,
+        "previous_event_id": "2018012201372902",
+        "normalized_distance": 0.2383
+      },
+      {
+        "id": "2020070305395627",
+        "magnitude": 3.1,
+        "longitude": 141.9063,
+        "latitude": 38.6387,
+        "depth_km": 47.219,
+        "previous_event_id": "2010062315125290",
+        "normalized_distance": 0.081
+      },
+      {
+        "id": "2020070318130502",
+        "magnitude": 2.5,
+        "longitude": 141.69769,
+        "latitude": 38.5575,
+        "depth_km": 53.66,
+        "previous_event_id": "2020021603510405",
+        "normalized_distance": 0.0794
+      },
+      {
+        "id": "2020080818262613",
+        "magnitude": 2.4,
+        "longitude": 141.69991,
+        "latitude": 38.5563,
+        "depth_km": 53.503,
+        "previous_event_id": "2019102418374685",
+        "normalized_distance": 0.0777
+      },
+      {
+        "id": "2020081813425226",
+        "magnitude": 2.4,
+        "longitude": 141.6926,
+        "latitude": 38.5575,
+        "depth_km": 53.783,
+        "previous_event_id": "2012092812543295",
+        "normalized_distance": 0.1367
+      },
+      {
+        "id": "2020091405591925",
+        "magnitude": 3.0,
+        "longitude": 141.5862,
+        "latitude": 38.4696,
+        "depth_km": 56.588,
+        "previous_event_id": "2019030716310157",
+        "normalized_distance": 0.2957
+      },
+      {
+        "id": "2020091421413513",
+        "magnitude": 3.3,
+        "longitude": 141.86279,
+        "latitude": 38.3352,
+        "depth_km": 45.915,
+        "previous_event_id": "2016012805452932",
+        "normalized_distance": 0.2524
+      },
+      {
+        "id": "2020091919300933",
+        "magnitude": 2.6,
+        "longitude": 141.599,
+        "latitude": 38.4587,
+        "depth_km": 55.8,
+        "previous_event_id": "2016112307070706",
+        "normalized_distance": 0.0696
+      },
+      {
+        "id": "2020101122554877",
+        "magnitude": 2.4,
+        "longitude": 141.69231,
+        "latitude": 38.5575,
+        "depth_km": 53.856,
+        "previous_event_id": "2020042213345336",
+        "normalized_distance": 0.1918
+      },
+      {
+        "id": "2020121723372549",
+        "magnitude": 2.4,
+        "longitude": 141.6922,
+        "latitude": 38.5574,
+        "depth_km": 53.855,
+        "previous_event_id": "2020101122554877",
+        "normalized_distance": 0.1603
+      },
+      {
+        "id": "2021012117441933",
+        "magnitude": 2.6,
+        "longitude": 141.86,
+        "latitude": 38.3237,
+        "depth_km": 45.765,
+        "previous_event_id": "2018090821250358",
+        "normalized_distance": 0.3002
+      },
+      {
+        "id": "2021012810405832",
+        "magnitude": 2.4,
+        "longitude": 141.6998,
+        "latitude": 38.5562,
+        "depth_km": 53.558,
+        "previous_event_id": "2019080219342751",
+        "normalized_distance": 0.2285
+      },
+      {
+        "id": "2021013120594743",
+        "magnitude": 3.2,
+        "longitude": 141.9037,
+        "latitude": 38.6384,
+        "depth_km": 47.055,
+        "previous_event_id": "2020100322124550",
+        "normalized_distance": 0.081
+      },
+      {
+        "id": "2021020315470284",
+        "magnitude": 3.8,
+        "longitude": 141.8972,
+        "latitude": 38.6216,
+        "depth_km": 47.101,
+        "previous_event_id": "2008102606353594",
+        "normalized_distance": 0.3492
+      },
+      {
+        "id": "2021020516070365",
+        "magnitude": 2.4,
+        "longitude": 141.69231,
+        "latitude": 38.5574,
+        "depth_km": 53.872,
+        "previous_event_id": "2012123113484560",
+        "normalized_distance": 0.1502
+      },
+      {
+        "id": "2021021707072284",
+        "magnitude": 4.3,
+        "longitude": 141.8663,
+        "latitude": 38.3287,
+        "depth_km": 45.9,
+        "previous_event_id": "2015112916383199",
+        "normalized_distance": 0.2564
+      },
+      {
+        "id": "2021032417351510",
+        "magnitude": 2.8,
+        "longitude": 141.5992,
+        "latitude": 38.4587,
+        "depth_km": 55.832,
+        "previous_event_id": "2017123012304542",
+        "normalized_distance": 0.1287
+      },
+      {
+        "id": "2021040404292530",
+        "magnitude": 2.6,
+        "longitude": 141.6922,
+        "latitude": 38.5576,
+        "depth_km": 53.894,
+        "previous_event_id": "2016061713562372",
+        "normalized_distance": 0.114
+      },
+      {
+        "id": "2021041406290923",
+        "magnitude": 2.5,
+        "longitude": 141.6998,
+        "latitude": 38.5563,
+        "depth_km": 53.505,
+        "previous_event_id": "2020080818262613",
+        "normalized_distance": 0.0994
+      },
+      {
+        "id": "2021041513321003",
+        "magnitude": 2.7,
+        "longitude": 141.6981,
+        "latitude": 38.5575,
+        "depth_km": 53.736,
+        "previous_event_id": "2018060701042946",
+        "normalized_distance": 0.1877
+      },
+      {
+        "id": "2021042414200478",
+        "magnitude": 3.2,
+        "longitude": 141.9035,
+        "latitude": 38.6386,
+        "depth_km": 47.072,
+        "previous_event_id": "2020100322124550",
+        "normalized_distance": 0.136
+      },
+      {
+        "id": "2021043010133755",
+        "magnitude": 3.0,
+        "longitude": 141.58569,
+        "latitude": 38.4696,
+        "depth_km": 56.643,
+        "previous_event_id": "2019030716310157",
+        "normalized_distance": 0.3472
+      },
+      {
+        "id": "2021051510101486",
+        "magnitude": 2.6,
+        "longitude": 141.6917,
+        "latitude": 38.5575,
+        "depth_km": 54.15,
+        "previous_event_id": "2017033023551828",
+        "normalized_distance": 0.1081
+      },
+      {
+        "id": "2021061917230696",
+        "magnitude": 2.4,
+        "longitude": 141.69209,
+        "latitude": 38.5575,
+        "depth_km": 54.039,
+        "previous_event_id": "2016121513215443",
+        "normalized_distance": 0.0444
+      },
+      {
+        "id": "2021070922041801",
+        "magnitude": 2.7,
+        "longitude": 141.69769,
+        "latitude": 38.5577,
+        "depth_km": 53.834,
+        "previous_event_id": "2017072608040450",
+        "normalized_distance": 0.1444
+      },
+      {
+        "id": "2021072618442360",
+        "magnitude": 2.5,
+        "longitude": 141.69189,
+        "latitude": 38.5577,
+        "depth_km": 54.045,
+        "previous_event_id": "2021061917230696",
+        "normalized_distance": 0.3054
+      },
+      {
+        "id": "2021073017174932",
+        "magnitude": 3.6,
+        "longitude": 141.90359,
+        "latitude": 38.6385,
+        "depth_km": 47.0,
+        "previous_event_id": "2020100322124550",
+        "normalized_distance": 0.1243
+      },
+      {
+        "id": "2021080908255000",
+        "magnitude": 2.5,
+        "longitude": 141.7041,
+        "latitude": 38.5568,
+        "depth_km": 53.481,
+        "previous_event_id": "2021060919262179",
+        "normalized_distance": 0.2078
+      },
+      {
+        "id": "2021081714215998",
+        "magnitude": 2.5,
+        "longitude": 141.69991,
+        "latitude": 38.5563,
+        "depth_km": 53.602,
+        "previous_event_id": "2020111117333882",
+        "normalized_distance": 0.3476
+      },
+      {
+        "id": "2021091408194113",
+        "magnitude": 2.6,
+        "longitude": 141.6927,
+        "latitude": 38.5577,
+        "depth_km": 53.791,
+        "previous_event_id": "2020081813425226",
+        "normalized_distance": 0.2542
+      },
+      {
+        "id": "2021092719584920",
+        "magnitude": 4.0,
+        "longitude": 141.89861,
+        "latitude": 38.6213,
+        "depth_km": 47.146,
+        "previous_event_id": "2021020315470284",
+        "normalized_distance": 0.2634
+      },
+      {
+        "id": "2021100804564471",
+        "magnitude": 2.7,
+        "longitude": 141.6975,
+        "latitude": 38.5575,
+        "depth_km": 53.854,
+        "previous_event_id": "2021070922041801",
+        "normalized_distance": 0.2741
+      },
+      {
+        "id": "2021102612363240",
+        "magnitude": 2.5,
+        "longitude": 141.6998,
+        "latitude": 38.5563,
+        "depth_km": 53.67,
+        "previous_event_id": "2019051718062787",
+        "normalized_distance": 0.1177
+      },
+      {
+        "id": "2021102923041499",
+        "magnitude": 2.5,
+        "longitude": 141.69189,
+        "latitude": 38.5577,
+        "depth_km": 54.114,
+        "previous_event_id": "2017091811140819",
+        "normalized_distance": 0.2807
+      },
+      {
+        "id": "2021110405121652",
+        "magnitude": 3.0,
+        "longitude": 141.586,
+        "latitude": 38.4697,
+        "depth_km": 56.673,
+        "previous_event_id": "2019122616010392",
+        "normalized_distance": 0.21
+      },
+      {
+        "id": "2021112202551636",
+        "magnitude": 3.2,
+        "longitude": 141.9037,
+        "latitude": 38.6385,
+        "depth_km": 46.942,
+        "previous_event_id": "2007122613372374",
+        "normalized_distance": 0.1854
+      },
+      {
+        "id": "2021113015403617",
+        "magnitude": 2.5,
+        "longitude": 141.7043,
+        "latitude": 38.5569,
+        "depth_km": 53.527,
+        "previous_event_id": "2017013121005728",
+        "normalized_distance": 0.1407
+      },
+      {
+        "id": "2021121700154017",
+        "magnitude": 2.5,
+        "longitude": 141.6924,
+        "latitude": 38.5575,
+        "depth_km": 53.839,
+        "previous_event_id": "2019030504090128",
+        "normalized_distance": 0.1758
+      },
+      {
+        "id": "2021123016585395",
+        "magnitude": 2.4,
+        "longitude": 141.6996,
+        "latitude": 38.5563,
+        "depth_km": 53.778,
+        "previous_event_id": "2016100919115740",
+        "normalized_distance": 0.2093
+      },
+      {
+        "id": "2022011721143367",
+        "magnitude": 2.6,
+        "longitude": 141.5985,
+        "latitude": 38.4586,
+        "depth_km": 56.017,
+        "previous_event_id": "2016061407120656",
+        "normalized_distance": 0.1331
+      },
+      {
+        "id": "2022012703205083",
+        "magnitude": 2.7,
+        "longitude": 141.698,
+        "latitude": 38.5574,
+        "depth_km": 53.684,
+        "previous_event_id": "2011112913230585",
+        "normalized_distance": 0.232
+      },
+      {
+        "id": "2022020400242105",
+        "magnitude": 2.5,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 54.052,
+        "previous_event_id": "2013100509232314",
+        "normalized_distance": 0.2198
+      },
+      {
+        "id": "2022022111131871",
+        "magnitude": 3.6,
+        "longitude": 141.9034,
+        "latitude": 38.6386,
+        "depth_km": 47.005,
+        "previous_event_id": "2021073017174932",
+        "normalized_distance": 0.0587
+      },
+      {
+        "id": "2022032112395178",
+        "magnitude": 2.5,
+        "longitude": 141.6996,
+        "latitude": 38.5565,
+        "depth_km": 53.492,
+        "previous_event_id": "2021041406290923",
+        "normalized_distance": 0.3038
+      },
+      {
+        "id": "2022032412555373",
+        "magnitude": 2.5,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 54.032,
+        "previous_event_id": "2022020400242105",
+        "normalized_distance": 0.1979
+      },
+      {
+        "id": "2022070914534491",
+        "magnitude": 3.6,
+        "longitude": 141.9035,
+        "latitude": 38.6387,
+        "depth_km": 47.064,
+        "previous_event_id": "2020100322124550",
+        "normalized_distance": 0.1046
+      },
+      {
+        "id": "2022071713490420",
+        "magnitude": 3.0,
+        "longitude": 141.58611,
+        "latitude": 38.47,
+        "depth_km": 56.65,
+        "previous_event_id": "2021110405121652",
+        "normalized_distance": 0.2315
+      },
+      {
+        "id": "2022071715414487",
+        "magnitude": 2.3,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 53.918,
+        "previous_event_id": "2016061713562372",
+        "normalized_distance": 0.3235
+      },
+      {
+        "id": "2022082619101406",
+        "magnitude": 2.4,
+        "longitude": 141.69881,
+        "latitude": 38.5563,
+        "depth_km": 53.788,
+        "previous_event_id": "2022061321310519",
+        "normalized_distance": 0.1283
+      },
+      {
+        "id": "2022083115425586",
+        "magnitude": 3.9,
+        "longitude": 141.8589,
+        "latitude": 38.3058,
+        "depth_km": 46.323,
+        "previous_event_id": "2014050210042042",
+        "normalized_distance": 0.2077
+      },
+      {
+        "id": "2022110103201981",
+        "magnitude": 3.4,
+        "longitude": 141.9037,
+        "latitude": 38.6387,
+        "depth_km": 47.111,
+        "previous_event_id": "2022070914534491",
+        "normalized_distance": 0.1556
+      },
+      {
+        "id": "2022110611125444",
+        "magnitude": 2.6,
+        "longitude": 141.6965,
+        "latitude": 38.5574,
+        "depth_km": 53.969,
+        "previous_event_id": "2022060410323961",
+        "normalized_distance": 0.2855
+      },
+      {
+        "id": "2022110921353306",
+        "magnitude": 2.5,
+        "longitude": 141.6911,
+        "latitude": 38.5575,
+        "depth_km": 54.139,
+        "previous_event_id": "2022053117083660",
+        "normalized_distance": 0.2084
+      },
+      {
+        "id": "2023010804501404",
+        "magnitude": 2.7,
+        "longitude": 141.59821,
+        "latitude": 38.4587,
+        "depth_km": 55.977,
+        "previous_event_id": "2020031717291896",
+        "normalized_distance": 0.1827
+      },
+      {
+        "id": "2023011017044426",
+        "magnitude": 3.8,
+        "longitude": 141.8985,
+        "latitude": 38.6213,
+        "depth_km": 47.08,
+        "previous_event_id": "2008102606353594",
+        "normalized_distance": 0.092
+      },
+      {
+        "id": "2023012609032783",
+        "magnitude": 2.4,
+        "longitude": 141.6991,
+        "latitude": 38.5564,
+        "depth_km": 53.702,
+        "previous_event_id": "2017020703203330",
+        "normalized_distance": 0.3188
+      },
+      {
+        "id": "2023021407510152",
+        "magnitude": 3.3,
+        "longitude": 141.9037,
+        "latitude": 38.6388,
+        "depth_km": 47.163,
+        "previous_event_id": "2022110103201981",
+        "normalized_distance": 0.1976
+      },
+      {
+        "id": "2023021901440748",
+        "magnitude": 2.9,
+        "longitude": 141.5863,
+        "latitude": 38.4699,
+        "depth_km": 56.614,
+        "previous_event_id": "2019030716310157",
+        "normalized_distance": 0.1931
+      },
+      {
+        "id": "2023022800460108",
+        "magnitude": 2.3,
+        "longitude": 141.69119,
+        "latitude": 38.5573,
+        "depth_km": 54.047,
+        "previous_event_id": "2022122004343969",
+        "normalized_distance": 0.267
+      },
+      {
+        "id": "2023031803315950",
+        "magnitude": 2.5,
+        "longitude": 141.6965,
+        "latitude": 38.5574,
+        "depth_km": 53.934,
+        "previous_event_id": "2022110611125444",
+        "normalized_distance": 0.3264
+      },
+      {
+        "id": "2023041115440062",
+        "magnitude": 2.5,
+        "longitude": 141.7034,
+        "latitude": 38.5568,
+        "depth_km": 53.557,
+        "previous_event_id": "2022062414294423",
+        "normalized_distance": 0.2594
+      },
+      {
+        "id": "2023042421575924",
+        "magnitude": 2.4,
+        "longitude": 141.6987,
+        "latitude": 38.5563,
+        "depth_km": 53.689,
+        "previous_event_id": "2022111100180241",
+        "normalized_distance": 0.3353
+      },
+      {
+        "id": "2023051717581423",
+        "magnitude": 2.6,
+        "longitude": 141.5986,
+        "latitude": 38.4587,
+        "depth_km": 55.886,
+        "previous_event_id": "2013031914502626",
+        "normalized_distance": 0.2578
+      },
+      {
+        "id": "2023061815404331",
+        "magnitude": 3.3,
+        "longitude": 141.9039,
+        "latitude": 38.6386,
+        "depth_km": 47.146,
+        "previous_event_id": "2023021407510152",
+        "normalized_distance": 0.1299
+      },
+      {
+        "id": "2023061821103346",
+        "magnitude": 2.4,
+        "longitude": 141.7032,
+        "latitude": 38.5568,
+        "depth_km": 53.559,
+        "previous_event_id": "2023041115440062",
+        "normalized_distance": 0.1816
+      },
+      {
+        "id": "2023071813304305",
+        "magnitude": 2.5,
+        "longitude": 141.6907,
+        "latitude": 38.5576,
+        "depth_km": 54.161,
+        "previous_event_id": "2022090207194155",
+        "normalized_distance": 0.2932
+      },
+      {
+        "id": "2023082103335930",
+        "magnitude": 3.3,
+        "longitude": 141.85879,
+        "latitude": 38.3048,
+        "depth_km": 46.377,
+        "previous_event_id": "2011070703175575",
+        "normalized_distance": 0.1995
+      },
+      {
+        "id": "2023090720111679",
+        "magnitude": 2.5,
+        "longitude": 141.70329,
+        "latitude": 38.5567,
+        "depth_km": 53.592,
+        "previous_event_id": "2022062414294423",
+        "normalized_distance": 0.1286
+      },
+      {
+        "id": "2023091606095166",
+        "magnitude": 2.3,
+        "longitude": 141.6909,
+        "latitude": 38.5573,
+        "depth_km": 54.14,
+        "previous_event_id": "2022110921353306",
+        "normalized_distance": 0.3086
+      },
+      {
+        "id": "2023092723441403",
+        "magnitude": 2.6,
+        "longitude": 141.5984,
+        "latitude": 38.4586,
+        "depth_km": 55.988,
+        "previous_event_id": "2020031717291896",
+        "normalized_distance": 0.1675
+      },
+      {
+        "id": "2023100113254936",
+        "magnitude": 4.0,
+        "longitude": 141.8988,
+        "latitude": 38.6215,
+        "depth_km": 47.106,
+        "previous_event_id": "2023011017044426",
+        "normalized_distance": 0.085
+      },
+      {
+        "id": "2023101710442058",
+        "magnitude": 2.5,
+        "longitude": 141.6987,
+        "latitude": 38.5563,
+        "depth_km": 53.811,
+        "previous_event_id": "2023071121524697",
+        "normalized_distance": 0.1672
+      },
+      {
+        "id": "2023110222302365",
+        "magnitude": 2.2,
+        "longitude": 141.6909,
+        "latitude": 38.5574,
+        "depth_km": 54.133,
+        "previous_event_id": "2023091606095166",
+        "normalized_distance": 0.1719
+      },
+      {
+        "id": "2023120217364521",
+        "magnitude": 3.6,
+        "longitude": 141.9041,
+        "latitude": 38.6387,
+        "depth_km": 47.136,
+        "previous_event_id": "2023061815404331",
+        "normalized_distance": 0.0743
+      },
+      {
+        "id": "2024010508580656",
+        "magnitude": 2.5,
+        "longitude": 141.6909,
+        "latitude": 38.5575,
+        "depth_km": 54.083,
+        "previous_event_id": "2023050508434040",
+        "normalized_distance": 0.1196
+      },
+      {
+        "id": "2024010605484696",
+        "magnitude": 2.4,
+        "longitude": 141.69859,
+        "latitude": 38.5562,
+        "depth_km": 53.822,
+        "previous_event_id": "2023071121524697",
+        "normalized_distance": 0.1263
+      },
+      {
+        "id": "2024010913500165",
+        "magnitude": 2.5,
+        "longitude": 141.6964,
+        "latitude": 38.5573,
+        "depth_km": 53.924,
+        "previous_event_id": "2023031803315950",
+        "normalized_distance": 0.1735
+      },
+      {
+        "id": "2024021109082365",
+        "magnitude": 2.4,
+        "longitude": 141.70329,
+        "latitude": 38.5567,
+        "depth_km": 53.539,
+        "previous_event_id": "2023041115440062",
+        "normalized_distance": 0.2402
+      },
+      {
+        "id": "2024022804442776",
+        "magnitude": 2.7,
+        "longitude": 141.5985,
+        "latitude": 38.4589,
+        "depth_km": 55.912,
+        "previous_event_id": "2023051717581423",
+        "normalized_distance": 0.2955
+      },
+      {
+        "id": "2024022921304211",
+        "magnitude": 2.2,
+        "longitude": 141.6909,
+        "latitude": 38.5574,
+        "depth_km": 54.129,
+        "previous_event_id": "2023110222302365",
+        "normalized_distance": 0.0559
+      },
+      {
+        "id": "2024031512195653",
+        "magnitude": 2.3,
+        "longitude": 141.69881,
+        "latitude": 38.5562,
+        "depth_km": 53.684,
+        "previous_event_id": "2023042421575924",
+        "normalized_distance": 0.1806
+      },
+      {
+        "id": "2024050203431276",
+        "magnitude": 3.3,
+        "longitude": 141.9037,
+        "latitude": 38.6386,
+        "depth_km": 47.107,
+        "previous_event_id": "2022110103201981",
+        "normalized_distance": 0.0435
+      },
+      {
+        "id": "2024050401272872",
+        "magnitude": 2.4,
+        "longitude": 141.7034,
+        "latitude": 38.5568,
+        "depth_km": 53.56,
+        "previous_event_id": "2023041115440062",
+        "normalized_distance": 0.0314
+      },
+      {
+        "id": "2024052010592611",
+        "magnitude": 2.5,
+        "longitude": 141.6909,
+        "latitude": 38.5574,
+        "depth_km": 54.13,
+        "previous_event_id": "2024022921304211",
+        "normalized_distance": 0.0116
+      },
+      {
+        "id": "2024060721352497",
+        "magnitude": 3.9,
+        "longitude": 141.8985,
+        "latitude": 38.6212,
+        "depth_km": 47.016,
+        "previous_event_id": "2023011017044426",
+        "normalized_distance": 0.1355
+      },
+      {
+        "id": "2024062819551448",
+        "magnitude": 2.4,
+        "longitude": 141.69859,
+        "latitude": 38.5561,
+        "depth_km": 53.795,
+        "previous_event_id": "2022061321310519",
+        "normalized_distance": 0.2279
+      },
+      {
+        "id": "2024080418580902",
+        "magnitude": 2.5,
+        "longitude": 141.7034,
+        "latitude": 38.5569,
+        "depth_km": 53.506,
+        "previous_event_id": "2023112515572748",
+        "normalized_distance": 0.2363
+      },
+      {
+        "id": "2024080706524836",
+        "magnitude": 2.4,
+        "longitude": 141.6909,
+        "latitude": 38.5574,
+        "depth_km": 54.156,
+        "previous_event_id": "2023091606095166",
+        "normalized_distance": 0.228
+      },
+      {
+        "id": "2024092707330678",
+        "magnitude": 2.6,
+        "longitude": 141.5983,
+        "latitude": 38.4585,
+        "depth_km": 55.976,
+        "previous_event_id": "2020031717291896",
+        "normalized_distance": 0.1424
+      },
+      {
+        "id": "2024100206242466",
+        "magnitude": 3.3,
+        "longitude": 141.9034,
+        "latitude": 38.6386,
+        "depth_km": 47.143,
+        "previous_event_id": "2023021407510152",
+        "normalized_distance": 0.1577
+      },
+      {
+        "id": "2024101413034868",
+        "magnitude": 2.4,
+        "longitude": 141.6911,
+        "latitude": 38.5575,
+        "depth_km": 54.1,
+        "previous_event_id": "2024010508580656",
+        "normalized_distance": 0.2534
+      },
+      {
+        "id": "2024102503012530",
+        "magnitude": 2.4,
+        "longitude": 141.69881,
+        "latitude": 38.5564,
+        "depth_km": 53.72,
+        "previous_event_id": "2023012609032783",
+        "normalized_distance": 0.3438
+      },
+      {
+        "id": "2024112901371995",
+        "magnitude": 2.9,
+        "longitude": 141.87869,
+        "latitude": 38.323,
+        "depth_km": 45.692,
+        "previous_event_id": "2023051411143112",
+        "normalized_distance": 0.2037
+      },
+      {
+        "id": "2025012908112332",
+        "magnitude": 2.9,
+        "longitude": 141.58569,
+        "latitude": 38.4695,
+        "depth_km": 56.741,
+        "previous_event_id": "2015012209433978",
+        "normalized_distance": 0.2119
+      },
+      {
+        "id": "2025013022423559",
+        "magnitude": 3.5,
+        "longitude": 141.8985,
+        "latitude": 38.6208,
+        "depth_km": 47.045,
+        "previous_event_id": "2023011017044426",
+        "normalized_distance": 0.1696
+      },
+      {
+        "id": "2025020601134090",
+        "magnitude": 2.5,
+        "longitude": 141.7039,
+        "latitude": 38.5568,
+        "depth_km": 53.529,
+        "previous_event_id": "2021060919262179",
+        "normalized_distance": 0.317
+      },
+      {
+        "id": "2025020817383454",
+        "magnitude": 2.4,
+        "longitude": 141.6996,
+        "latitude": 38.5562,
+        "depth_km": 53.598,
+        "previous_event_id": "2020111117333882",
+        "normalized_distance": 0.294
+      },
+      {
+        "id": "2025021100063133",
+        "magnitude": 2.3,
+        "longitude": 141.6915,
+        "latitude": 38.5575,
+        "depth_km": 54.025,
+        "previous_event_id": "2020061710132895",
+        "normalized_distance": 0.2683
+      },
+      {
+        "id": "2025021405014314",
+        "magnitude": 3.3,
+        "longitude": 141.90379,
+        "latitude": 38.6389,
+        "depth_km": 47.092,
+        "previous_event_id": "2022110103201981",
+        "normalized_distance": 0.113
+      },
+      {
+        "id": "2025042800055108",
+        "magnitude": 2.5,
+        "longitude": 141.6915,
+        "latitude": 38.5576,
+        "depth_km": 54.15,
+        "previous_event_id": "2021051510101486",
+        "normalized_distance": 0.1908
+      },
+      {
+        "id": "2025050618221347",
+        "magnitude": 3.9,
+        "longitude": 141.8992,
+        "latitude": 38.6215,
+        "depth_km": 47.106,
+        "previous_event_id": "2023100113254936",
+        "normalized_distance": 0.0641
+      },
+      {
+        "id": "2025051523594219",
+        "magnitude": 2.4,
+        "longitude": 141.69949,
+        "latitude": 38.5563,
+        "depth_km": 53.785,
+        "previous_event_id": "2021123016585395",
+        "normalized_distance": 0.1291
+      },
+      {
+        "id": "2025052300420326",
+        "magnitude": 2.3,
+        "longitude": 141.6976,
+        "latitude": 38.5576,
+        "depth_km": 53.664,
+        "previous_event_id": "2020021603510405",
+        "normalized_distance": 0.1334
+      },
+      {
+        "id": "2025071001384377",
+        "magnitude": 3.3,
+        "longitude": 141.9041,
+        "latitude": 38.6386,
+        "depth_km": 47.159,
+        "previous_event_id": "2023120217364521",
+        "normalized_distance": 0.0833
+      },
+      {
+        "id": "2025072109092413",
+        "magnitude": 2.4,
+        "longitude": 141.6917,
+        "latitude": 38.5573,
+        "depth_km": 54.095,
+        "previous_event_id": "2017091811140819",
+        "normalized_distance": 0.2351
+      },
+      {
+        "id": "2025082015352368",
+        "magnitude": 3.1,
+        "longitude": 141.8631,
+        "latitude": 38.3349,
+        "depth_km": 45.883,
+        "previous_event_id": "2020091421413513",
+        "normalized_distance": 0.2343
+      },
+      {
+        "id": "2025111310275537",
+        "magnitude": 2.4,
+        "longitude": 141.6922,
+        "latitude": 38.5575,
+        "depth_km": 53.864,
+        "previous_event_id": "2020101122554877",
+        "normalized_distance": 0.1361
+      },
+      {
+        "id": "2025111516570429",
+        "magnitude": 3.5,
+        "longitude": 141.9039,
+        "latitude": 38.6387,
+        "depth_km": 47.13,
+        "previous_event_id": "2023120217364521",
+        "normalized_distance": 0.0538
+      },
+      {
+        "id": "2025112512175877",
+        "magnitude": 3.7,
+        "longitude": 141.8987,
+        "latitude": 38.6213,
+        "depth_km": 47.058,
+        "previous_event_id": "2023011017044426",
+        "normalized_distance": 0.0655
+      },
+      {
+        "id": "2025120902000596",
+        "magnitude": 2.4,
+        "longitude": 141.6994,
+        "latitude": 38.5563,
+        "depth_km": 53.675,
+        "previous_event_id": "2017042705475715",
+        "normalized_distance": 0.0932
+      },
+      {
+        "id": "2026012914461508",
+        "magnitude": 2.4,
+        "longitude": 141.70351,
+        "latitude": 38.5569,
+        "depth_km": 53.57,
+        "previous_event_id": "2024050401272872",
+        "normalized_distance": 0.196
+      },
+      {
+        "id": "2026030604490189",
+        "magnitude": 2.2,
+        "longitude": 141.6922,
+        "latitude": 38.5575,
+        "depth_km": 53.879,
+        "previous_event_id": "2025111310275537",
+        "normalized_distance": 0.1856
+      },
+      {
+        "id": "2026033010051615",
+        "magnitude": 4.0,
+        "longitude": 141.8595,
+        "latitude": 38.3072,
+        "depth_km": 46.62,
+        "previous_event_id": "2011042613521995",
+        "normalized_distance": 0.3077
+      },
+      {
+        "id": "2026041407353894",
+        "magnitude": 2.4,
+        "longitude": 141.6996,
+        "latitude": 38.5561,
+        "depth_km": 53.641,
+        "previous_event_id": "2020111117333882",
+        "normalized_distance": 0.3261
+      },
+      {
+        "id": "2026051100251917",
+        "magnitude": 3.5,
+        "longitude": 141.9068,
+        "latitude": 38.6388,
+        "depth_km": 47.318,
+        "previous_event_id": "2019100422063351",
+        "normalized_distance": 0.1688
+      },
+      {
+        "id": "2026052104055818",
+        "magnitude": 2.3,
+        "longitude": 141.69189,
+        "latitude": 38.5574,
+        "depth_km": 54.0,
+        "previous_event_id": "2018012201372902",
+        "normalized_distance": 0.2449
+      },
+      {
+        "id": "2026062418280296",
+        "magnitude": 2.5,
+        "longitude": 141.5988,
+        "latitude": 38.4585,
+        "depth_km": 55.948,
+        "previous_event_id": "2018071302584395",
+        "normalized_distance": 0.2654
+      },
+      {
+        "id": "2026080922023668",
+        "magnitude": 2.3,
+        "longitude": 141.6918,
+        "latitude": 38.5575,
+        "depth_km": 54.041,
+        "previous_event_id": "2022032412555373",
+        "normalized_distance": 0.0992
+      },
+      {
+        "id": "2026082001015942",
+        "magnitude": 2.4,
+        "longitude": 141.70037,
+        "latitude": 38.55592,
+        "depth_km": 53.669,
+        "previous_event_id": "2015062215523991",
+        "normalized_distance": 0.2599
+      },
+      {
+        "id": "2026091216561058",
+        "magnitude": 2.9,
+        "longitude": 141.58558,
+        "latitude": 38.46982,
+        "depth_km": 56.789,
+        "previous_event_id": "2015012209433978",
+        "normalized_distance": 0.2396
+      },
+      {
+        "id": "2026092421303993",
+        "magnitude": 3.8,
+        "longitude": 141.69941,
+        "latitude": 38.18218,
+        "depth_km": 50.733,
+        "previous_event_id": "2022020803284375",
+        "normalized_distance": 0.3239
+      },
+      {
+        "id": "2026101322052126",
+        "magnitude": 3.6,
+        "longitude": 141.72612,
+        "latitude": 38.53815,
+        "depth_km": 52.812,
+        "previous_event_id": "2016090409151747",
+        "normalized_distance": 0.0591
+      },
+      {
+        "id": "2026101422190699",
+        "magnitude": 3.9,
+        "longitude": 141.89987,
+        "latitude": 38.62113,
+        "depth_km": 47.008,
+        "previous_event_id": "2024060721352497",
+        "normalized_distance": 0.2365
+      }
+    ],
+    "reclassified": [],
+    "method": "Reference get_close2: 3-D distance / mean source radius <= 0.35, |delta M| <= 0.3, source radii from 3 MPa stress drop. Position-based candidates; no additional waveform confirmation.",
+    "method_sha256": "4378732b312df18fe9e8f892ba917999a89223a3671a5b275b03c3eb8e0f14c5",
+    "catalogue_sha256": "fc358a5903b8b40c907ab185b56fc25d659b1298f68dfe2af3eadf51299b6102",
+    "pair_count": 2394,
+    "event_count": 21218
+  }
+}
