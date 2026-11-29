@@ -1,0 +1,33 @@
+{
+  "id": "20261129T123350050050",
+  "completed_at": "2026-11-29T12:33:50.050368+09:00",
+  "windows": [
+    {
+      "window": 4,
+      "relocation_sha256": "549da894f92e04708e0b256991c7f0c26a8b92dc3078779809692382d8595062",
+      "selection": "rawcc-ge-0.85_weights-mf1.0-lf0.95-lf1-0.9-lf2-0.85_snet-lf1-lf2_rdepth-v2"
+    }
+  ],
+  "images": [
+    {
+      "name": "map_cross_kiban_win4.jpg",
+      "sha256": "fbc33a22f642883555fc3bf31ded4e27d624f941100a04a567c6bfe1b97ceab5"
+    }
+  ],
+  "reference": {
+    "description": "Archived 2026-08-13 combined cumulative DD solution; current-method rerun not claimed.",
+    "manifest_sha256": "18f9acd478905dd4988621ca99ee9b89222cf96cdb33324a6c9bf49652ba9854"
+  },
+  "repeater_catalogue_sha256": "b9266c332fc587ebe71f4737673ff12570f85dc54ef06886ec6d90031249debc",
+  "repeaters": {
+    "baseline": true,
+    "new": [],
+    "historical": [],
+    "reclassified": [],
+    "method": "Reference get_close2: 3-D distance / mean source radius <= 0.35, |delta M| <= 0.3, source radii from 3 MPa stress drop. Position-based candidates; no additional waveform confirmation.",
+    "method_sha256": "4378732b312df18fe9e8f892ba917999a89223a3671a5b275b03c3eb8e0f14c5",
+    "catalogue_sha256": "b9266c332fc587ebe71f4737673ff12570f85dc54ef06886ec6d90031249debc",
+    "pair_count": 1317,
+    "event_count": 19524
+  }
+}
