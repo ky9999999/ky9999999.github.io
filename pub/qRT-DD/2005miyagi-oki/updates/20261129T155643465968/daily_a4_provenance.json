@@ -26,6 +26,8 @@
     210,
     297
   ],
+  "section_aspect_ratio": 1,
+  "latest_linewidth_pt": 4.5,
   "stress_drop_mpa": 10,
   "radius_formula": "(7*M0/(16*stress_drop))**(1/3)",
   "moment_formula": "10**(1.5*M_JMA+9.1) Nm, same as original mag2size3",
