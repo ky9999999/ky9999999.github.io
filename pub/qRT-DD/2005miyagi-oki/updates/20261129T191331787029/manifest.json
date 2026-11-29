@@ -1,0 +1,137 @@
+{
+  "id": "20261129T191331787029",
+  "completed_at": "2026-11-29T19:13:31.788427+09:00",
+  "windows": [
+    {
+      "window": 5,
+      "selection": "land-only-rebuilt-l2-reference",
+      "relocation_sha256": "a2b78da3037c9a34f1af9cf4004d7e91793ae868dae46f71af146b3163772c37",
+      "relocation_method": {
+        "enabled": true,
+        "normalization": "l2",
+        "binary": "/mnt/out/qRT-DD_space/daily/2005miyagi-oki/l2-hypodd/hypoDD_l2",
+        "large_event_magnitude": 5.5,
+        "small_damping": [
+          1.08666,
+          1.08666,
+          0.90555
+        ],
+        "large_damping": 0.14,
+        "large_iterations": 50,
+        "large_p_weight": 1.0,
+        "large_s_weight": 0.2,
+        "large_residual_cutoff": 6.0,
+        "timeout_seconds": 1800,
+        "note": "Land-only window 5, with rebuilt L2 historical anchors and origin-consistent cached CC/CT.",
+        "binary_sha256": "2dcb05c455fbcd59e0e62c172236c66159924a4172f6211c0a8e7bd2eff83c17",
+        "validation": {
+          "normalization": "legacy conversion and 4x-data duplication verified",
+          "integration": "S-net window-5 replay: split 3.5 exercises both stages; production split 5.5 tested separately",
+          "production_replay_targets": 121,
+          "production_replay_relocated": 117,
+          "unresolved_internal_ids": [
+            28090,
+            28094,
+            28128,
+            28150
+          ]
+        },
+        "recover_small_with_ct": true
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "daily_a4_overview_EN.png",
+      "sha256": "d94074183bba65bed91312729a6e4aee1aa096209bf66ed9bf730cea57a898ab"
+    }
+  ],
+  "reference": {
+    "description": "PROVISIONAL land-only L2 catalogue (CT-stage damping 0.14): small-event CC+CT followed by CT relocation of all unresolved small and large events. The CT stage recovered 2894 small events; 6 with extreme shifts are retained in diagnostics but excluded from this reference. Historical not adopted: 92 small and 0 large events. Window 5 updated against the rebuilt reference. Archived waveform correlations reused. Damping remains provisional; location sensitivity has not been eliminated.",
+    "manifest_sha256": "4249f57592188c9a8832af5b438ba6b7401f9a17efff4624e72df8732f93b512",
+    "network_label": "Land only",
+    "figure_label": "Provisional L2 reference; large-event damping 0.14"
+  },
+  "provisional": true,
+  "historical_unresolved": {
+    "small": 92,
+    "large": []
+  },
+  "historical_ct_recovered_small": 2888,
+  "quarantined_reference_events": {
+    "2502": {
+      "event_id": "2011031217035636",
+      "horizontal_shift_km": 56.1316600562879,
+      "origin_shift_seconds": 0.6,
+      "depth_km": 11.948,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    },
+    "2503": {
+      "event_id": "2011031217273604",
+      "horizontal_shift_km": 51.416848060945405,
+      "origin_shift_seconds": 0.74,
+      "depth_km": 4.354,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    },
+    "2521": {
+      "event_id": "2011031302103034",
+      "horizontal_shift_km": 52.67652113104158,
+      "origin_shift_seconds": -4.0,
+      "depth_km": 26.834,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    },
+    "2611": {
+      "event_id": "2011031402321875",
+      "horizontal_shift_km": 60.41176693446862,
+      "origin_shift_seconds": -5.91,
+      "depth_km": 14.671,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    },
+    "2783": {
+      "event_id": "2011031601321974",
+      "horizontal_shift_km": 60.65044905717396,
+      "origin_shift_seconds": 0.68,
+      "depth_km": 86.961,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    },
+    "4300": {
+      "event_id": "2011032814100074",
+      "horizontal_shift_km": 51.613711816699976,
+      "origin_shift_seconds": 6.27,
+      "depth_km": 45.576,
+      "reason": "Exceeds provisional reference validity gate; raw CT result retained."
+    }
+  },
+  "latest_unresolved": [
+    28090
+  ],
+  "audit_sha256": "1c1c7a390734afa08de30732965886ddf49a641cec723caa3c65c50ecd092df2",
+  "repeater_catalogue_sha256": "a2b78da3037c9a34f1af9cf4004d7e91793ae868dae46f71af146b3163772c37",
+  "figure_inputs": {
+    "latest.out": "c5a36d7d1a40bdc336a13e2737c1d690b8bf879048726588a42b2860e69c4ab0",
+    "sections.dat": "703217ff254edb7699b9b3dd4cb3326a693056660df4a40c448a742f9fa90b43"
+  },
+  "legacy_images": [],
+  "downloads": [
+    {
+      "name": "daily_a4_overview_EN.pdf",
+      "sha256": "204d99a1d88b077634eb020829c833404905762e605c90e95827fcda806847fd"
+    },
+    {
+      "name": "daily_a4_provenance.json",
+      "sha256": "e171bdf1310485e20709dc1ec976d88ef76b6bafec44a2ae4a5d67de6e124796"
+    }
+  ],
+  "overview_version": 1,
+  "repeaters": {
+    "baseline": true,
+    "new": [],
+    "historical": [],
+    "reclassified": [],
+    "method": "Reference get_close2: 3-D distance / mean source radius <= 0.35, |delta M| <= 0.3, source radii from 3 MPa stress drop. Position-based candidates; no additional waveform confirmation.",
+    "method_sha256": "4378732b312df18fe9e8f892ba917999a89223a3671a5b275b03c3eb8e0f14c5",
+    "catalogue_sha256": "a2b78da3037c9a34f1af9cf4004d7e91793ae868dae46f71af146b3163772c37",
+    "pair_count": 13408,
+    "event_count": 28059
+  }
+}
