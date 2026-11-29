@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
-<rect width="1100" height="520" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="820" viewBox="0 0 1100 820">
+<rect width="1100" height="820" fill="white"/>
 <style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#193044} .grid{stroke:#e2e8ee;stroke-width:1}</style>
 <text x="80" y="35" font-size="25" text-anchor="start">Miyagi-oki | Earthquake counts &amp; background activity</text>
 <text x="80" y="62" font-size="15" text-anchor="start">JMA catalogue  •  M ≥ 2.0  •  Depth ≤ 60 km  •  Fixed Miyagi polygon</text>
@@ -44,6 +44,39 @@
 <line x1="1049.90" y1="305.44" x2="1053.30" y2="315.30" stroke="#0669b2" stroke-width="2" stroke-dasharray="4 4"/>
 <circle cx="1053.30" cy="315.30" r="4" fill="white" stroke="#0669b2" stroke-width="2"/>
 <text transform="translate(23,273.0) rotate(-90)" text-anchor="middle" font-size="13">Count / month</text>
-<text x="80" y="468" font-size="14" text-anchor="start">Data through 2026-11-27 19:23 JST · Final month incomplete; counts are not extrapolated.</text>
-<text x="80" y="493" font-size="14" text-anchor="start">ΣP: expected background count per month · Frozen reference: 2013–2024 · JMA positions, not DD positions.</text>
+<text x="80" y="470" font-size="18" text-anchor="start">Recent 36 months · Monthly counts · Linear axis</text>
+<rect x="1027.92" y="485" width="27.08" height="225" fill="#fff1d6"/>
+<line x1="80.00" y1="710.00" x2="1055.00" y2="710.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="715.0" font-size="13" text-anchor="end">0</text>
+<line x1="80.00" y1="665.00" x2="1055.00" y2="665.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="670.0" font-size="13" text-anchor="end">10</text>
+<line x1="80.00" y1="620.00" x2="1055.00" y2="620.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="625.0" font-size="13" text-anchor="end">20</text>
+<line x1="80.00" y1="575.00" x2="1055.00" y2="575.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="580.0" font-size="13" text-anchor="end">30</text>
+<line x1="80.00" y1="530.00" x2="1055.00" y2="530.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="535.0" font-size="13" text-anchor="end">40</text>
+<line x1="80.00" y1="485.00" x2="1055.00" y2="485.00" stroke="#e2e8ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="70" y="490.0" font-size="13" text-anchor="end">50</text>
+<line x1="120.62" y1="710.00" x2="120.62" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="120.625" y="734" font-size="13" text-anchor="middle">2024-01</text>
+<line x1="283.12" y1="710.00" x2="283.12" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="283.125" y="734" font-size="13" text-anchor="middle">2024-07</text>
+<line x1="445.62" y1="710.00" x2="445.62" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="445.625" y="734" font-size="13" text-anchor="middle">2025-01</text>
+<line x1="608.12" y1="710.00" x2="608.12" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="608.125" y="734" font-size="13" text-anchor="middle">2025-07</text>
+<line x1="770.62" y1="710.00" x2="770.62" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="770.625" y="734" font-size="13" text-anchor="middle">2026-01</text>
+<line x1="933.12" y1="710.00" x2="933.12" y2="715.00" stroke="#657989" stroke-width="1" stroke-dasharray="none"/>
+<text x="933.125" y="734" font-size="13" text-anchor="middle">2026-07</text>
+<polyline points="93.54,543.50 120.62,507.50 147.71,516.50 174.79,566.00 201.88,548.00 228.96,516.50 256.04,534.50 283.12,530.00 310.21,552.50 337.29,561.50 364.38,525.50 391.46,498.50 418.54,548.00 445.62,566.00 472.71,503.00 499.79,566.00 526.88,557.00 553.96,566.00 581.04,539.00 608.12,530.00 635.21,521.00 662.29,525.50 689.38,494.00 716.46,525.50 743.54,543.50 770.62,570.50 797.71,525.50 824.79,606.50 851.88,543.50 878.96,534.50 906.04,579.50 933.12,588.50 960.21,570.50 987.29,530.00 1014.38,525.50" fill="none" stroke="#93a0ad" stroke-width="1.8"/>
+<line x1="1014.38" y1="525.50" x2="1041.46" y2="575.00" stroke="#93a0ad" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="1041.46" cy="575.00" r="4" fill="white" stroke="#93a0ad" stroke-width="2"/>
+<polyline points="93.54,597.18 120.62,525.77 147.71,553.72 174.79,588.27 201.88,593.13 228.96,544.26 256.04,549.85 283.12,557.18 310.21,579.10 337.29,589.99 364.38,560.38 391.46,556.33 418.54,585.12 445.62,595.07 472.71,587.33 499.79,583.14 526.88,594.93 553.96,589.99 581.04,598.13 608.12,558.66 635.21,592.68 662.29,603.26 689.38,542.87 716.46,569.69 743.54,590.93 770.62,596.06 797.71,578.01 824.79,614.15 851.88,604.29 878.96,583.91 906.04,603.80 933.12,605.28 960.21,596.64 987.29,567.35 1014.38,565.68" fill="none" stroke="#0669b2" stroke-width="2.5"/>
+<line x1="1014.38" y1="565.68" x2="1041.46" y2="608.21" stroke="#0669b2" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="1041.46" cy="608.21" r="4" fill="white" stroke="#0669b2" stroke-width="2"/>
+<text transform="translate(23,597.5) rotate(-90)" text-anchor="middle" font-size="13">Count / month</text>
+<text x="80" y="765" font-size="14" text-anchor="start">Data through 2026-11-27 19:23 JST · Final month incomplete; counts are not extrapolated.</text>
+<text x="80" y="790" font-size="14" text-anchor="start">ΣP: expected background count per month · Frozen reference: 2013–2024 · JMA positions, not DD positions.</text>
 </svg>
