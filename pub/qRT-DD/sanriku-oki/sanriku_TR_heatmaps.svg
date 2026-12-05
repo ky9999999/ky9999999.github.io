@@ -465,7 +465,7 @@
 <rect x="368.75" y="370.00" width="11.8" height="11.8" fill="#a0a0a0"/>
 <rect x="368.75" y="358.25" width="11.8" height="11.8" fill="#8e8e8e"/>
 <rect x="368.75" y="346.50" width="11.8" height="11.8" fill="#878787"/>
-<rect x="368.75" y="334.75" width="11.8" height="11.8" fill="#878787"/>
+<rect x="368.75" y="334.75" width="11.8" height="11.8" fill="#848484"/>
 <rect x="368.75" y="323.00" width="11.8" height="11.8" fill="#939393"/>
 <rect x="368.75" y="311.25" width="11.8" height="11.8" fill="#afafaf"/>
 <rect x="368.75" y="299.50" width="11.8" height="11.8" fill="#b1b1b1"/>
@@ -629,7 +629,7 @@
 <text x="63" y="140.0" font-size="15" text-anchor="end">3</text>
 <text x="63" y="93.0" font-size="15" text-anchor="end">4</text>
 <text x="87" y="113" font-size="17" text-anchor="start">All years: 2003–2026</text>
-<text x="87" y="137" font-size="16" text-anchor="start">N=11,089 · Mc 3.0 · b=0.7137</text>
+<text x="87" y="137" font-size="16" text-anchor="start">N=11,090 · Mc 3.0 · b=0.7137</text>
 <text x="87" y="161" font-size="15" text-anchor="start">Below inherited eta threshold: 42.5%</text>
 <text x="310.0" y="567" font-size="18" text-anchor="middle">log10 rescaled time T</text>
 <rect x="593.50" y="217.25" width="11.8" height="11.8" fill="#fbfbfb"/>
@@ -1055,7 +1055,7 @@
 <rect x="863.75" y="370.00" width="11.8" height="11.8" fill="#c8c8c8"/>
 <rect x="863.75" y="358.25" width="11.8" height="11.8" fill="#9e9e9e"/>
 <rect x="863.75" y="346.50" width="11.8" height="11.8" fill="#969696"/>
-<rect x="863.75" y="334.75" width="11.8" height="11.8" fill="#afafaf"/>
+<rect x="863.75" y="334.75" width="11.8" height="11.8" fill="#ababab"/>
 <rect x="863.75" y="323.00" width="11.8" height="11.8" fill="#8e8e8e"/>
 <rect x="863.75" y="311.25" width="11.8" height="11.8" fill="#b3b3b3"/>
 <rect x="863.75" y="299.50" width="11.8" height="11.8" fill="#a7a7a7"/>
@@ -1152,7 +1152,7 @@
 <rect x="922.50" y="264.25" width="11.8" height="11.8" fill="#fbfbfb"/>
 <rect x="934.25" y="417.00" width="11.8" height="11.8" fill="#cdcdcd"/>
 <rect x="934.25" y="405.25" width="11.8" height="11.8" fill="#252525"/>
-<rect x="934.25" y="393.50" width="11.8" height="11.8" fill="#202020"/>
+<rect x="934.25" y="393.50" width="11.8" height="11.8" fill="#212121"/>
 <rect x="934.25" y="381.75" width="11.8" height="11.8" fill="#7d7d7d"/>
 <rect x="934.25" y="370.00" width="11.8" height="11.8" fill="#858585"/>
 <rect x="934.25" y="358.25" width="11.8" height="11.8" fill="#4a4a4a"/>
@@ -1206,7 +1206,7 @@
 <text x="899.0" y="536" font-size="15" text-anchor="middle">-2</text>
 <text x="993.0" y="536" font-size="15" text-anchor="middle">0</text>
 <text x="582" y="113" font-size="17" text-anchor="start">Excluding 2011–2012</text>
-<text x="582" y="137" font-size="16" text-anchor="start">N=6,620 · Mc 3.0 · b=0.7137</text>
+<text x="582" y="137" font-size="16" text-anchor="start">N=6,621 · Mc 3.0 · b=0.7137</text>
 <text x="582" y="161" font-size="15" text-anchor="start">Below inherited eta threshold: 34.9%</text>
 <text x="805.0" y="567" font-size="18" text-anchor="middle">log10 rescaled time T</text>
 <rect x="1088.50" y="276.00" width="11.8" height="11.8" fill="#f9f9f9"/>
