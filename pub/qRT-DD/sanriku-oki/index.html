@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanriku-oki | Earthquake counts and background activity</title>
+<style>body{font:17px/1.6 system-ui;max-width:1100px;margin:40px auto;padding:0 20px;color:#193044;background:#f5f7fa}h1{line-height:1.2}section{background:white;padding:24px;margin:24px 0;border:1px solid #dce3e9;border-radius:8px}h2{font-size:23px}h3{font-size:20px}img{display:block;width:100%;height:auto;margin:20px auto}a{color:#17639b}.note{border-left:4px solid #98b4c5;padding-left:16px}</style></head><body>
+<h1>Sanriku-oki: earthquake activity</h1>
+<p><a href="../2005miyagi-oki/">Miyagi-oki qRT-DD page</a></p>
+<section><h2>Earthquake counts and background activity</h2>
+<p><strong>Area:</strong> 141.8–144.0°E, 39.0–41.4°N, matching the four-mainshock sequence map.
+The statistics use JMA locations, M ≥ 3.0, and depth ≤ 60 km. The illustrated sequence map used M ≥ 2.0 and depth ≤ 100 km; only its horizontal extent is adopted here.</p>
+<p class="note">Independent snapshot prepared on 6 December 2026 (JST). Latest selected earthquake: 2026-12-03 18:27:53.260000 JST.
+This page has no DD results and is not yet connected to automatic daily updates.</p>
+<p>Gray: all earthquakes per month. Blue: expected background count, ΣP, from the fixed-reference monitor.
+The final month is incomplete and is not extrapolated. The lower panel enlarges the recent 36 months.</p>
+<a href="sanriku_activity.svg?v=184b1175933d"><img src="sanriku_activity.svg?v=184b1175933d" alt="Sanriku long-term and recent monthly earthquake counts and background activity"></a>
+<h3 id="nearest-neighbor">Nearest-neighbor time–space structure</h3>
+<p>Left: all years; middle: excluding calendar years 2011–2012; right: 2011–2012 only.
+Period selection changes which events are displayed; nearest parents are retained from the full history.
+All panels use 0.25 × 0.25 bins and a shared linear grayscale of events per 1,000 in each panel.</p>
+<a href="sanriku_TR_heatmaps.svg?v=392a886d5b29"><img loading="lazy" src="sanriku_TR_heatmaps.svg?v=392a886d5b29" alt="Sanriku T–R heatmaps for all years, excluding 2011–2012, and 2011–2012 only"></a>
+<h3>Method and interpretation</h3>
+<p>Nearest-neighbor analysis in time–space–magnitude (Zaliapin &amp; Ben-Zion).
+η = Δt r<sup>1.6</sup>10<sup>−bm</sup>, b = 0.7137, with years and epicentral distance in km.
+T and R each receive half the magnitude weight, so η = TR.
+The red line is log<sub>10</sub>η = −4.8175. Below-threshold fractions are not background probabilities or ΣP.</p>
+<p>The b value and η threshold are transferred from the earlier Sanriku monitor and have not been refitted for this map extent.
+Parent selection and the randomized reference were recomputed within this extent.
+Background weights use a frozen 2013–2024 reference (100 randomizations, seed 2).
+This fixed-reference monitor is a variant, not a reproduction of every step of the published declustering algorithm.
+Low ΣP does not imply low total seismic activity.</p>
+<p><strong>References:</strong><br>
+Zaliapin, I., &amp; Ben-Zion, Y. (2013). <a href="https://doi.org/10.1002/jgrb.50179">Earthquake clusters in southern California I: Identification and stability</a>.<br>
+Zaliapin, I., &amp; Ben-Zion, Y. (2020). <a href="https://doi.org/10.1029/2018JB017120">Earthquake declustering using the nearest-neighbor approach in space-time-magnitude domain</a>.</p>
+</section></body></html>
