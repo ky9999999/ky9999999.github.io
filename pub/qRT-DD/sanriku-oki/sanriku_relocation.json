@@ -333,5 +333,122 @@
       }
     }
   ],
-  "svg_sha256": "01af4b4ef0d7aeff5f4335a3facd463e644354e7d6495f2fe0066cca5ba1b3dc"
+  "svg_sha256": "a475a5a77f5672776893130ee18ad2fe93a0dd48113177c5fa4f5cdb5e7b8dd5",
+  "slip_overlays": {
+    "source_figure": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/pl-figureT34_intro.gmt",
+    "units": "metres",
+    "models": [
+      {
+        "name": "1994/12",
+        "grid": "work/figure1_1994_update_20261203/slip1994_figure5.grd",
+        "levels": [
+          0.4,
+          0.8,
+          1.2,
+          1.6,
+          2.0
+        ],
+        "color": "#16852a",
+        "style": "--",
+        "min_lat": 39.75,
+        "label": [
+          143.25,
+          40.63
+        ],
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/figure1_1994_update_20261203/slip1994_figure5.grd",
+        "source_sha256": "a8af46974db3bc6f5eb1f06f0d854ab1417e98d726c51a8f803eb9729e121526",
+        "contour_file": "contour_0.xy",
+        "contour_sha256": "88cf52c837f2707fa288c8352cfab11c78d7cef1804eac63f37ff8b6094b0033"
+      },
+      {
+        "name": "2025/11/9 (17:03)",
+        "grid": "work/plot_reference_slip/2025110917033924.grd",
+        "levels": [
+          0.6
+        ],
+        "color": "#5b4233",
+        "style": "-",
+        "label": [
+          143.55,
+          39.31
+        ],
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/plot_reference_slip/2025110917033924.grd",
+        "source_sha256": "3b3f42ffdb47afefe5ef3b3f719840a0b96c7fc80f4a788d21aa2818d2619a54",
+        "contour_file": "contour_1.xy",
+        "contour_sha256": "870ca88999d9af4b65883ca92ab4e4094e96dc89c6e07b56de094f918a36ebf5"
+      },
+      {
+        "name": "2025/11/9 (17:54)",
+        "grid": "work/plot_reference_slip/2025110917543849.grd",
+        "levels": [
+          0.6
+        ],
+        "color": "#5b4233",
+        "style": "-",
+        "label": null,
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/plot_reference_slip/2025110917543849.grd",
+        "source_sha256": "34840ff28db1c624d17a8ab4a5347b64c8d1f2dbfb52f32af5e27f561548de31",
+        "contour_file": "contour_2.xy",
+        "contour_sha256": "51664aaf2a209ba8b404828b78f16ae80ed855c209ce365bc1c4ab94b93472ad"
+      },
+      {
+        "name": "2025/12/8",
+        "grid": "work/plot_reference_slip/slip2025_Mw7.6_aomori-oki_tele-egf.grd",
+        "levels": [
+          0.5,
+          1.3,
+          2.0
+        ],
+        "color": "#9b2226",
+        "style": "-",
+        "label": [
+          142.22,
+          41.21
+        ],
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/plot_reference_slip/slip2025_Mw7.6_aomori-oki_tele-egf.grd",
+        "source_sha256": "72c3e746698e21a5d426c750a4ed4ae5e905c326b0000e5cf17799cc411f7ec4",
+        "contour_file": "contour_3.xy",
+        "contour_sha256": "944c981c708bf2f94eacd82519b96855ab2e902383141c85de1eb0f1b2e9f4a1"
+      },
+      {
+        "name": "2026/4/20",
+        "grid": "work/plot_reference_slip/slip2026R2.grd",
+        "levels": [
+          0.5,
+          1.3,
+          2.0
+        ],
+        "color": "#7b2499",
+        "style": "-",
+        "max_lat": 40.2,
+        "label": [
+          143.39,
+          39.73
+        ],
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/plot_reference_slip/slip2026R2.grd",
+        "source_sha256": "0432786491b0738eba5a82fa35a01de5a94242d998d004e3e971c140080c497e",
+        "contour_file": "contour_4.xy",
+        "contour_sha256": "6bc1cd3b0f7a0e7d1e4cfc5013b0b0e1f5fbde807ed1f7300ff78674e9b8409a"
+      },
+      {
+        "name": "2026/6/25",
+        "grid": "work/paper_slip_grids/slip202606_egf_kik_snet.grd",
+        "levels": [
+          0.4,
+          1.2
+        ],
+        "color": "#ae3c17",
+        "style": "-",
+        "label": [
+          142.43,
+          40.34
+        ],
+        "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/work/paper_slip_grids/slip202606_egf_kik_snet.grd",
+        "source_sha256": "04cc118d1d116df2148d2fd8ac7e84c97e73f55efd58cd2bad3d4bfe485bea63",
+        "contour_file": "contour_5.xy",
+        "contour_sha256": "1d2c53821c67c331871849e1e813c4288c5a764eba9e3a07ae4ec4709c6e3008"
+      }
+    ],
+    "note": "Same models/levels as Figure T34; 1994 display north of 39.75N, April 2026 south of 40.2N. No interpolation or re-inversion. Magenta schematic curves in the source figure are not treated as quantitative slip contours."
+  }
 }
