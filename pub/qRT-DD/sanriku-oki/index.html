@@ -1,13 +1,28 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sanriku-oki | Earthquake counts and background activity</title>
+<title>Sanriku-oki | qRT-DD and earthquake activity</title>
 <style>body{font:17px/1.6 system-ui;max-width:1100px;margin:40px auto;padding:0 20px;color:#193044;background:#f5f7fa}h1{line-height:1.2}section{background:white;padding:24px;margin:24px 0;border:1px solid #dce3e9;border-radius:8px}h2{font-size:23px}h3{font-size:20px}img{display:block;width:100%;height:auto;margin:20px auto}a{color:#17639b}.note{border-left:4px solid #98b4c5;padding-left:16px}</style></head><body>
-<h1>Sanriku-oki: earthquake activity</h1>
+<h1>Sanriku-oki: qRT-DD and earthquake activity</h1>
 <p><a href="../2005miyagi-oki/">Miyagi-oki qRT-DD page</a></p>
+<section id="relocation"><h2>qRT-DD relocated hypocenters</h2>
+<p><strong>Method:</strong> qRT-DD (Matsumoto &amp; Yoshida). S-net incremental relocation, M ≥ 2.
+The existing broader computational area (141.4–145.1°E, 39.0–41.9°N) supplies reference events;
+the map shows 141.8–144.0°E, 39.0–41.4°N, matching the activity panels. Depth: 0–80 km.</p>
+<p>Window 34. Latest input earthquake in this window: 2026-12-05 22:11:49.97 JST.<br>
+Relocation products completed: 2026-12-07T03:49:43.005785+09:00.
+12,843 relocated events are shown, including 81 from the latest window.</p>
+<p>Red: previous windows. Thick blue outlines: latest window. Symbol sizes increase with magnitude.
+Both depth projections include the full map area and use equal horizontal and vertical kilometre scales.
+Events without a successful relocation are not plotted.</p>
+<a href="sanriku_relocation.svg?v=fe2d2ff478cb"><img src="sanriku_relocation.svg?v=fe2d2ff478cb" alt="Sanriku qRT-DD relocated epicentres and longitude–depth and latitude–depth projections"></a>
+<p class="note">The regional job checks for new M ≥ 2 events daily and processes only the added window.
+Completed results are picked up by the daily Web update. Existing windows are reused.
+This is the existing S-net processing configuration, not the Miyagi centroid-to-hypocenter / L2-damping variant.
+Activity and nearest-neighbor statistics below continue to use JMA locations.</p></section>
 <section><h2>Earthquake counts and background activity</h2>
 <p><strong>Area:</strong> 141.8–144.0°E, 39.0–41.4°N, matching the four-mainshock sequence map.
 The statistics use JMA locations, M ≥ 3.0, and depth ≤ 60 km. The illustrated sequence map used M ≥ 2.0 and depth ≤ 100 km; only its horizontal extent is adopted here.</p>
-<p class="note">Automatically checked daily at 04:15 JST. Last successful source check: 2026-12-09 04:15:04.653185+09:00.
+<p class="note">Automatically checked daily at 04:15 JST. Last successful source check: 2026-12-09 08:30:04.916909+09:00.
 Latest selected earthquake: 2026-12-05 22:11:49.970000 JST. Activity and T–R figures update together after a successful calculation.
 If input or publication fails, the last successful page is retained.</p>
 <p>Gray: all earthquakes per month. Blue: expected background count, ΣP, from the fixed-reference monitor.

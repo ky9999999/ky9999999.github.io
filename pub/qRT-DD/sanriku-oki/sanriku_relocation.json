@@ -1,0 +1,337 @@
+{
+  "window": 34,
+  "input_events": 109,
+  "latest_input_event": "2026120522114997",
+  "completed_at_jst": "2026-12-07T03:49:43.005785+09:00",
+  "displayed_events": 12843,
+  "displayed_new_events": 81,
+  "total_relocated_events": 14859,
+  "map_extent": [
+    141.8,
+    144.0,
+    39.0,
+    41.4
+  ],
+  "depth_range_km": [
+    0,
+    80
+  ],
+  "computational_extent": [
+    141.4,
+    145.1,
+    39.0,
+    41.9
+  ],
+  "network": "S-net",
+  "method": "qRT-DD (Matsumoto & Yoshida)",
+  "processing": "Existing S-net incremental workflow; not the Miyagi two-stage/L2 variant.",
+  "windows": [
+    {
+      "window": 1,
+      "input_events": 15480,
+      "relocated_events": 13862,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win1.out": "05ae2e255dba21b954e1e8c20270f9d216a4e54ffcf0f4f96c03f3e2f3ae9ef6",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win1_M2.out": "3779b5586590c3124b3e34e0157b65a9923a8e1489836135bc1a90f9b34e4ff2"
+      }
+    },
+    {
+      "window": 2,
+      "input_events": 10,
+      "relocated_events": 10,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win2.out": "23a91cab5831fd2093210d564ec4e3b8b60ba9c676cde4106c44d4554dd23206",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win2_M2.out": "8204229939a93b0f9afe5bae77ab8dd8d05b3e5a38cccad2fc0385e4c3f7b6a8"
+      }
+    },
+    {
+      "window": 3,
+      "input_events": 13,
+      "relocated_events": 12,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win3.out": "e62c59f2a8f0b19a1ebf09240711bc793fff765e1bc887d7126e18158abb325e",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win3_M2.out": "4d61da6b884246fd60a875f1331f297594c699a59a82540fc1bd1157b85131d9"
+      }
+    },
+    {
+      "window": 4,
+      "input_events": 12,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win4.out": "37b4f32b4d0b3885041dc7c28b57de97ee878ed67c26ecfe5ae15db303eee520",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win4_M2.out": "8a8ed89896daceee1ecf60f23a2368d56c154ced14338290670a3b9422351950"
+      }
+    },
+    {
+      "window": 5,
+      "input_events": 10,
+      "relocated_events": 9,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win5.out": "7e5fe9f35f2b6f7ff115debb56e7961579bfd1286c22331ae17a163dc21b02dc",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win5_M2.out": "95f49d89cc4256393faa2ccddeb8f29ae73657c4ab8043a876716d6638d27794"
+      }
+    },
+    {
+      "window": 6,
+      "input_events": 12,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win6.out": "d4d8d360e7d9c46dd4d70d52291269eb5227d16d1424c3f846d1158eff7731a3",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win6_M2.out": "0e68f8aae0927ea8b9a8724792be8c77629b0c920892d6fa7aacebcaf440e79c"
+      }
+    },
+    {
+      "window": 7,
+      "input_events": 5,
+      "relocated_events": 5,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win7.out": "11373f2f72eca9fd16ce6e96ded70a6f3bda952eb91ba8d864bef8e1281f6089",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win7_M2.out": "c4f52299578b25627c765690bbc7eb1ecd9a98ffc62aa6704a4fcfdef481b2f2"
+      }
+    },
+    {
+      "window": 8,
+      "input_events": 37,
+      "relocated_events": 31,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win8.out": "f95247f20a60b6fc0675a72780aeab0e1f25f3921fb236650b6ff7a0f3c34a70",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win8_M2.out": "ee6b4af4e45c5736649629327d6f669abed8d5812aec6560d1e9cecc46285c3c"
+      }
+    },
+    {
+      "window": 9,
+      "input_events": 36,
+      "relocated_events": 33,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win9.out": "d1b6d89f44d9b11f1590286680e802eee13a39a9a8d27260c64a1dc855e04fa7",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win9_M2.out": "3c5543e019144c186a182ce491e856e2f5b48355f0405903462e2f5f91e8ba2c"
+      }
+    },
+    {
+      "window": 10,
+      "input_events": 8,
+      "relocated_events": 7,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win10.out": "ef5bce30e5be7a652cf78cc83b0b1a0c478b55058c2208a66758035ed3c50157",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win10_M2.out": "660eb70d4f6f90677095ec2c2b46890bc9949f1096b4076edb4fc60fdf01cb0e"
+      }
+    },
+    {
+      "window": 11,
+      "input_events": 242,
+      "relocated_events": 219,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win11.out": "a4f5606dae61eb19e38c9d9b016e5da4d957d18eb91a5a1ba24924d02af485b7",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win11_M2.out": "8296176996b39940c4854fa7d29e8d0613e0c386e056aec2bd9546c1e569c710"
+      }
+    },
+    {
+      "window": 12,
+      "input_events": 28,
+      "relocated_events": 25,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win12.out": "dab985491a8d145f7f6e0e95bc9abf1c492e04539766a41df9d04588a6067cda",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win12_M2.out": "5c900b841a4f9a97717f3d1f78942842766387cedb039a0279a8eedfd1d385c4"
+      }
+    },
+    {
+      "window": 13,
+      "input_events": 19,
+      "relocated_events": 17,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win13.out": "d8cf7d06dd2e4821a6e46ba2f7e30a15fb0c99102968462390e1f77ab37179f6",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win13_M2.out": "58d9b52c9d5a0382f955baf6f289320262bab9f6287e7bfbe7ba688903c89431"
+      }
+    },
+    {
+      "window": 14,
+      "input_events": 134,
+      "relocated_events": 125,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win14.out": "b9e66c18c2eb82b64edf6119419362f2a6bafb0a5e4059e2666078021bfebff6",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win14_M2.out": "fd3b0975ba5f7efc806a977329e69bc4b7c4182df5d4ba163c3bb6ac47c6fec0"
+      }
+    },
+    {
+      "window": 15,
+      "input_events": 17,
+      "relocated_events": 16,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win15.out": "00f0b4ddec1abcac22f15e063c9c7a6976faba259d59ebf4cf34132719c180f8",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win15_M2.out": "60e7b8ab5fbfd2f4cab6b1f8fffdfbd6ec6e6aa726920c5bed095db3abe81e53"
+      }
+    },
+    {
+      "window": 16,
+      "input_events": 33,
+      "relocated_events": 32,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win16.out": "6d16fb27543fcd01b4715261b6cad2f5690c74a539073d2389d77c1b7842296a",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win16_M2.out": "f740f4599212d09461d86c73e22b3d6589468650d09790ba1852e11bbe9e78ca"
+      }
+    },
+    {
+      "window": 17,
+      "input_events": 32,
+      "relocated_events": 29,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win17.out": "55e6a0d789004afa814dc7b6b10b8d0e853cd093df3b2a72597ec73bf1f8abcc",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win17_M2.out": "a72cfc6584a658601e4ed729a6df7c2fc805c2341a119feece8ad7ced344f1fd"
+      }
+    },
+    {
+      "window": 18,
+      "input_events": 11,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win18.out": "0c998c922f62f92efc593890a9819b075b209c2196229503db59d395223454ef",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win18_M2.out": "199c51a95911e008c0a5b0c1f8766b942048abd8a80aa2911f1faa7fe4c1969a"
+      }
+    },
+    {
+      "window": 19,
+      "input_events": 10,
+      "relocated_events": 8,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win19.out": "b97feb84fe5286d035ce3f3547b023f1137ebfa443e1cf9a7ed5eb4d1e64ca97",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win19_M2.out": "c14f26fa8219662a1850706735a5c51737f00918884cdeeff7c885b941d5c7bf"
+      }
+    },
+    {
+      "window": 20,
+      "input_events": 5,
+      "relocated_events": 5,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win20.out": "cff698f3ab52b4abf63c527f2bba3a316706f00bc8ce51b7dd95e331d5da4b41",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win20_M2.out": "ed281ba33033dd82df1fac0aaac7ebefc3f52c39ce782a205e1df00b530bbad5"
+      }
+    },
+    {
+      "window": 21,
+      "input_events": 22,
+      "relocated_events": 20,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win21.out": "ec83e0998dbd0274ed10267b2b5b01f9bd40be20bcd9aee107108a938e9e2302",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win21_M2.out": "d1e2b20e336efa5d1a3ae688735baf6572386dd3b07e054360c1909c2305c6ae"
+      }
+    },
+    {
+      "window": 22,
+      "input_events": 19,
+      "relocated_events": 17,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win22.out": "a870e5b8ab6a7fa8d5304f0b4f76b123c58847cd5a324e77735f43c0f4011b65",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win22_M2.out": "4b08ea1fc80629e06347738145f637e145aafb9e70ce7f847ecf249adffd91f9"
+      }
+    },
+    {
+      "window": 23,
+      "input_events": 73,
+      "relocated_events": 69,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win23.out": "e0425e986c35c2d5a16c069fe01e8d31cff4ae9ae68d6899adf7c5e42ddc5d11",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win23_M2.out": "ba45fe752d1d06ae5acb6ae0ab81ecca52833369903eac47b13479468bfa6cab"
+      }
+    },
+    {
+      "window": 24,
+      "input_events": 17,
+      "relocated_events": 16,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win24.out": "f713f77d61e2a5936556caf3367d8156fe290083d05090486867d6f24e17be8c",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win24_M2.out": "e460ec9320d576b5485f167a8dd7dd986edd70e7e47043591c3f03b4e8b81baf"
+      }
+    },
+    {
+      "window": 25,
+      "input_events": 24,
+      "relocated_events": 24,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win25.out": "140eecba0c578b6699b7826dee6b45d7fc663502f705d42469546ce98bf7e97f",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win25_M2.out": "1426787bdb30c29defc18bb19ffd9d0d035234ac43d92b9ab86ebc8f712aa130"
+      }
+    },
+    {
+      "window": 26,
+      "input_events": 11,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win26.out": "373936b0e9a0336c771ed64a3073d5755b2463a55d22236417020cead0ff4aa1",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win26_M2.out": "5d44a88c7242fa3130a2a8e9a8ee0a494e7cf6423ef582d59d55157717b00ed6"
+      }
+    },
+    {
+      "window": 27,
+      "input_events": 7,
+      "relocated_events": 7,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win27.out": "bb2cbb084aafc0209aaa78a66a8313cfefbf10c9360c468cb0fd3e96deba7046",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win27_M2.out": "4b0d1e45df8d24026d060794bc69e465e66a14216408e6d8433b21943d70751e"
+      }
+    },
+    {
+      "window": 28,
+      "input_events": 17,
+      "relocated_events": 15,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win28.out": "4b42a60c16c89fe0792282286feb3116b0b8bcfaa8699b0a589231d5c286f961",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win28_M2.out": "188881bd71ad7eafdb8092cc4d5435c315d010e3922b54fe1f055e513ce02e77"
+      }
+    },
+    {
+      "window": 29,
+      "input_events": 14,
+      "relocated_events": 14,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win29.out": "58e5aaff4738d7067d12e67df8fa3c99e450e540402a3b26dbb4d12f2f64e28a",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win29_M2.out": "628713cc0032f7a6f5a41605bbcf75aa42fe78d84f6cf282047f8b8fad91dc9c"
+      }
+    },
+    {
+      "window": 30,
+      "input_events": 10,
+      "relocated_events": 8,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win30.out": "135f8e8029660eb77f53ec035f21fe9c391a5c40a81043863e9d76bac51f53b5",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win30_M2.out": "b124aa98a41cafd3e6dc45d27fb3edbb349b273d9c3c01fd509e9834e3533fb6"
+      }
+    },
+    {
+      "window": 31,
+      "input_events": 22,
+      "relocated_events": 22,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win31.out": "9e78ac389a45dfbbbe72b751045397b5fd0f7b01975dbf517b207be20f98e546",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win31_M2.out": "4b42264f97ef49ff089ebd3dca9efdaaab063cf1d88378e2cc8187cdd3e3a9ad"
+      }
+    },
+    {
+      "window": 32,
+      "input_events": 15,
+      "relocated_events": 14,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win32.out": "63fb27ada4eadb848634ee13a60469e8b1aa78a4356874bab264bf65a5d1adea",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win32_M2.out": "6d86df2627e4384bbf13679498f3d2b03fbdbdda8725aba482b619bd868e4823"
+      }
+    },
+    {
+      "window": 33,
+      "input_events": 58,
+      "relocated_events": 53,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win33.out": "b6d3846ee7ff08d3f726ed95e6b14e854820c74bc67de7be39ecb12e3bac5079",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win33_M2.out": "8e067506321ff1705fe1fd98837abb077585e0797e7d11bcef6d9933e3489f87"
+      }
+    },
+    {
+      "window": 34,
+      "input_events": 109,
+      "relocated_events": 91,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win34.out": "770bbc3c84cb74c7ffc5af9b8dc7463ff6660d412d6423032ec4c67b9679b84e",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win34_M2.out": "a9aa6f82a4bbc73c8fd062cdc3d002ac186bfcf04f1de9e3aff8e5a5262eb959"
+      }
+    }
+  ],
+  "svg_sha256": "fe2d2ff478cbb58e8ee41c3b71d6f4dfb7e3a35dcd7a2c7360a5178397fda28e"
+}
