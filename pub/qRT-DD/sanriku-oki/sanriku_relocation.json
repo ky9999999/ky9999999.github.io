@@ -1,11 +1,11 @@
 {
-  "window": 34,
-  "input_events": 109,
-  "latest_input_event": "2026120522114997",
-  "completed_at_jst": "2026-12-07T03:49:43.005785+09:00",
-  "displayed_events": 12843,
-  "displayed_new_events": 81,
-  "total_relocated_events": 14859,
+  "window": 36,
+  "input_events": 8,
+  "latest_input_event": "2026120823592870",
+  "completed_at_jst": "2026-12-10T02:45:56.826302+09:00",
+  "displayed_events": 12858,
+  "displayed_new_events": 7,
+  "total_relocated_events": 14878,
   "map_extent": [
     141.8,
     144.0,
@@ -15,6 +15,12 @@
   "depth_range_km": [
     0,
     80
+  ],
+  "display_map_extent": [
+    141.8,
+    145.0,
+    39.0,
+    41.4
   ],
   "computational_extent": [
     141.4,
@@ -331,9 +337,27 @@
         "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win34.out": "770bbc3c84cb74c7ffc5af9b8dc7463ff6660d412d6423032ec4c67b9679b84e",
         "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win34_M2.out": "a9aa6f82a4bbc73c8fd062cdc3d002ac186bfcf04f1de9e3aff8e5a5262eb959"
       }
+    },
+    {
+      "window": 35,
+      "input_events": 12,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win35.out": "df672c7408c70d67af063462a72bd5d0c2e3d3f0d3e5aebadd730eb3a635ea3c",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win35_M2.out": "5be3cf271830ef9384cc487a5330929c5a4a8390025782ff33194561bf7f5b9d"
+      }
+    },
+    {
+      "window": 36,
+      "input_events": 8,
+      "relocated_events": 8,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win36.out": "b8c533d38d9819b7890d989dfbe49bb4c11d7a1c0e3ad5ba90ed471f0e5436b9",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win36_M2.out": "52b3c2d7352a51547270efcb4c7a1d9867e3be92d49b51a0e113fe3d4d521f81"
+      }
     }
   ],
-  "svg_sha256": "a64c0b7a8e0408357b630ad004441fcdda81e13a61b6690686be00e1b5ab4471",
+  "svg_sha256": "8c09c19c070321e1b753db713265f8e072eabe4d9f2cdc8a162b5ea2fe98b9c2",
   "slip_overlays": {
     "source_figure": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/pl-figureT34_intro.gmt",
     "units": "metres",
@@ -451,12 +475,6 @@
     ],
     "note": "Same models/levels as Figure T34; 1994 display north of 39.75N, April 2026 south of 40.2N. No interpolation or re-inversion. Magenta schematic curves in the source figure are not treated as quantitative slip contours."
   },
-  "display_map_extent": [
-    141.8,
-    145.0,
-    39.0,
-    41.4
-  ],
   "trench": {
     "source": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/gmt/trench.dat",
     "sha256": "ca687b953fc9c6a1e6c171c5281fcf7903d1ac1c0a69aa392a8b671c84b5e66c",
