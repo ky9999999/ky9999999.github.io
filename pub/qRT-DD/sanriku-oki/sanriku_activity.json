@@ -1,7 +1,7 @@
 {
-  "data_through_jst": "2026-12-08T23:59:28.700000",
-  "source_sha256": "45c380a10258a57fed74528bc9da42a4d43e7c882cac8a66657b9ac667a365a7",
-  "jma_catalogue_sha256": "1100bc8d58599547b99320fa503ab1011267df7dbaf0f417de866fd63f8e4892",
+  "data_through_jst": "2026-12-09T05:41:53.510000",
+  "source_sha256": "9be61ad767312fd4833ee8ff48553e2106e0f1e60640f5dcc6209e95225a1ba8",
+  "jma_catalogue_sha256": "471d1cb5a58235abc17d701a17fa708f1a136989cc58af43d72438d417480452",
   "reference": "2013-01-01 <= t < 2025-01-01",
   "region": "sanriku_sequence",
   "mc": 3,
@@ -9,5 +9,5 @@
   "depth_max_km": 60,
   "positions": "JMA, not DD",
   "partial_final_month": true,
-  "svg_sha256": "ec377a7f58fc2f7e2d1de13492b6306dc85985ac820ae9ea1068b4b143c74b5a"
+  "svg_sha256": "c96a09e769d88c2def97b68f190c68bf9f67ceac6ef7f04d5d4b5e7c5bece1a5"
 }
