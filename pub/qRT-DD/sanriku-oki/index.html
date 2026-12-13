@@ -30,9 +30,9 @@ The statistics use JMA locations, M ≥ 3.0, and depth ≤ 60 km. The illustrate
 <p class="note">Automatically checked daily at 04:15 JST. Last successful source check: 2026-12-13 04:15:04.528719+09:00.
 Latest selected earthquake: 2026-12-10 06:45:50.970000 JST. Activity and T–R figures update together after a successful calculation.
 If input or publication fails, the last successful page is retained.</p>
-<p>Gray: all earthquakes per month. Blue: expected background count, ΣP, from the fixed-reference monitor.
+<p>Gray: all earthquakes per month. Blue: expected background count, ΣP, from the time-local reference monitor.
 The final month is incomplete and is not extrapolated. The lower panel enlarges the recent 36 months.</p>
-<a href="sanriku_activity.svg?v=c52d21e1c914"><img src="sanriku_activity.svg?v=c52d21e1c914" alt="Sanriku long-term and recent monthly earthquake counts and background activity"></a>
+<a href="sanriku_activity.svg?v=0dcb6d1ba80d"><img src="sanriku_activity.svg?v=0dcb6d1ba80d" alt="Sanriku long-term and recent monthly earthquake counts and background activity"></a>
 <h3 id="nearest-neighbor">Nearest-neighbor time–space structure</h3>
 <p>Left: all years; middle: excluding calendar years 2011–2012; right: 2011–2012 only.
 Period selection changes which events are displayed; nearest parents are retained from the full history.
@@ -45,8 +45,12 @@ T and R each receive half the magnitude weight, so η = TR.
 The red line is log<sub>10</sub>η = −4.8175. Below-threshold fractions are not background probabilities or ΣP.</p>
 <p>The b value and η threshold are transferred from the earlier Sanriku monitor and have not been refitted for this map extent.
 Parent selection and the randomized reference were recomputed within this extent.
-Background weights use a frozen 2013–2024 reference (100 randomizations, seed 2).
-This fixed-reference monitor is a variant, not a reproduction of every step of the published declustering algorithm.
+Reference: times shuffled within ±45 days (K = 10), with W = 90 days and seed = 41.
+Each event keeps its location and magnitude; shifted times are clipped to the catalogue bounds, and self-pairs are excluded.
+P = min(1, η / 10<sup>lk</sup>), where lk is the mean log<sub>10</sub> reference proximity.
+Random draws are fixed per event for append-stable updates. The last 90 days are recomputed after additions;
+background weights in the final 45 days are provisional.
+This time-local extension uses the nearest-neighbor framework cited below; it does not reproduce every step of the original declustering algorithm.
 Low ΣP does not imply low total seismic activity.</p>
 <p><strong>References:</strong><br>
 Zaliapin, I., &amp; Ben-Zion, Y. (2013). <a href="https://doi.org/10.1002/jgrb.50179">Earthquake clusters in southern California I: Identification and stability</a>.<br>

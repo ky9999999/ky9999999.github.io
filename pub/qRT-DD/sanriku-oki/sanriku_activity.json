@@ -1,13 +1,18 @@
 {
   "data_through_jst": "2026-12-10T06:45:50.970000",
-  "source_sha256": "42f3ff45cb776acff8b2be3be00d679e7f9ea8928872a24832da8f20a0592fbd",
+  "source_sha256": "c462442cdafcfea2bbcffe51b660aa2f6a4ae64cccf4467ea3f038c1698b2883",
   "jma_catalogue_sha256": "6035cd0e5e0913e77197a180903acd756ead895fc13f0ce1a08362a87e1d6263",
-  "reference": "2013-01-01 <= t < 2025-01-01",
+  "reference": "times shuffled within \u00b145 days (K = 10)",
+  "reference_window_days": 90.0,
+  "reference_K": 10,
+  "reference_seed": 41,
+  "reference_refresh_days": 90.0,
+  "reference_random_layout": "event-major",
   "region": "sanriku_sequence",
   "mc": 3,
   "calibration": "Transferred Sanriku b and eta0; exploratory for this extent",
   "depth_max_km": 60,
   "positions": "JMA, not DD",
   "partial_final_month": true,
-  "svg_sha256": "c52d21e1c91408b4a497f6032792eea56626c701742292e5e27d595eeddf2343"
+  "svg_sha256": "0dcb6d1ba80dd7d74b3051307f132091a4f77f44aa2e2d459b10d59b44fc700f"
 }
