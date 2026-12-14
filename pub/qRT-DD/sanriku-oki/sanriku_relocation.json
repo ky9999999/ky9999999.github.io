@@ -1,11 +1,11 @@
 {
-  "window": 38,
-  "input_events": 10,
-  "latest_input_event": "2026121020160927",
-  "completed_at_jst": "2026-12-12T03:24:25.113527+09:00",
-  "displayed_events": 12873,
-  "displayed_new_events": 9,
-  "total_relocated_events": 14894,
+  "window": 41,
+  "input_events": 8,
+  "latest_input_event": "2026121321162987",
+  "completed_at_jst": "2026-12-15T03:45:15.309646+09:00",
+  "displayed_events": 12888,
+  "displayed_new_events": 7,
+  "total_relocated_events": 14910,
   "map_extent": [
     141.8,
     144.0,
@@ -373,9 +373,36 @@
         "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win38.out": "06fc02fa193da662720a6cfb301553dac4f770805e651cfff26022370ab410ca",
         "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win38_M2.out": "c2045b6dbb1f223f2fea7074962d11bd9642e5c126c87067c0d6358fa6d8a1fb"
       }
+    },
+    {
+      "window": 39,
+      "input_events": 7,
+      "relocated_events": 7,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win39.out": "052645d3f3a93b751e8a37052cddb716f8735dd974fbbea82b5a103fb4db7048",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win39_M2.out": "5dbaac810dc9cb5e21908e00f32b12dbac354672eb01342b71c93bbb7ea99c83"
+      }
+    },
+    {
+      "window": 40,
+      "input_events": 2,
+      "relocated_events": 2,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win40.out": "3d66fc750d367645cd179595ddb344827fe1b508fe1dce812971fd01932ad1ad",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win40_M2.out": "52909379b6b9ec12c8d796deb0b85f9262420162b45e64d691079a72e4378ee9"
+      }
+    },
+    {
+      "window": 41,
+      "input_events": 8,
+      "relocated_events": 7,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win41.out": "5996d4211c31ba1587065fa74edec36ca13bda211c0a3bae96e159515bd95efa",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win41_M2.out": "9180ee1fe8d4b0bb44528a97dc2f732a3df095dab020ac0e309056e3bd6f4f5f"
+      }
     }
   ],
-  "svg_sha256": "9148c9925ba0dae703160af8f747424adce428b50d4bd45a4a4a1e94f8ca5d78",
+  "svg_sha256": "b38df4b7ec75f2c58e3e86361c09cdf6c46f427b4d625482dd4249666c1b556f",
   "slip_overlays": {
     "source_figure": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/pl-figureT34_intro.gmt",
     "units": "metres",
