@@ -1,11 +1,11 @@
 {
-  "window": 48,
-  "input_events": 6,
-  "latest_input_event": "2026122012482994",
-  "completed_at_jst": "2026-12-22T03:05:35.370969+09:00",
-  "displayed_events": 12916,
-  "displayed_new_events": 5,
-  "total_relocated_events": 14943,
+  "window": 49,
+  "input_events": 8,
+  "latest_input_event": "2026122116465624",
+  "completed_at_jst": "2026-12-23T03:08:45.910704+09:00",
+  "displayed_events": 12924,
+  "displayed_new_events": 8,
+  "total_relocated_events": 14951,
   "map_extent": [
     141.8,
     144.0,
@@ -463,9 +463,18 @@
         "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win48.out": "d539db972f444d56260ed94369680cbc1df9e7130a03e9cd37cd0f8cb1e73605",
         "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win48_M2.out": "53e07a04c03dcf5227473811307fc5820233a380acf340e343f5ef467d34d448"
       }
+    },
+    {
+      "window": 49,
+      "input_events": 8,
+      "relocated_events": 8,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win49.out": "4159c9238aa49b869f65a37e71c4c2ce73413d91cb9f04ae30b8529e1e333be5",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win49_M2.out": "142f633ebbd5ace53e8a7e60de8c659e7c38c4be3ad07026b3cc2e16e9122748"
+      }
     }
   ],
-  "svg_sha256": "8c2c6ad31c3384063bb8368abb7443cedd32b4539a9b6e2061ea8e2c16b2cb5d",
+  "svg_sha256": "aa408a47a2bb9004cb30dcf60bbb263b27b7d3166a21e309f20a964e11f72af3",
   "slip_overlays": {
     "source_figure": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/pl-figureT34_intro.gmt",
     "units": "metres",
