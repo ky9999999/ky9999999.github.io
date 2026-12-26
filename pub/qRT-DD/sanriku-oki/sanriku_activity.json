@@ -1,7 +1,7 @@
 {
-  "data_through_jst": "2026-12-24T07:22:56.460000",
-  "source_sha256": "cbc8ba2b08322f3563f70b34718225ae90a6bb124ffb22a5819afda5b0d2c026",
-  "jma_catalogue_sha256": "8a964e99863326dffbd7320691b501dceb8e529cd0258008ec669475af0a00d8",
+  "data_through_jst": "2026-12-25T06:37:36.220000",
+  "source_sha256": "3210a8392cda13571a372eb06d2d46cf80f03a2f6ddfa7da1262086c84f7ea77",
+  "jma_catalogue_sha256": "871f7afde940f87e999639213b708d942f13cc453533dad03a85492e518b6dee",
   "reference": "times shuffled within \u00b145 days (K = 10)",
   "reference_window_days": 90.0,
   "reference_K": 10,
@@ -14,5 +14,5 @@
   "depth_max_km": 60,
   "positions": "JMA, not DD",
   "partial_final_month": true,
-  "svg_sha256": "5342b6a19421a7a8e9676a2016f438d5ecaa195ffccfc363d65df12abaaec160"
+  "svg_sha256": "7e88e80ca930bd0382d4af6b4e0eaa0156a8eec959033adb0deece66bc38e2f3"
 }
