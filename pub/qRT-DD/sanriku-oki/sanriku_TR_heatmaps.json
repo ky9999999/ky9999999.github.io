@@ -6,14 +6,14 @@
   "periods": [
     {
       "period": "All years: 2003\u20132026",
-      "N": 11108,
-      "below_threshold_percent": 42.47389268995319,
+      "N": 11111,
+      "below_threshold_percent": 42.47142471424714,
       "outside_plot": 0
     },
     {
       "period": "Excluding 2011\u20132012",
-      "N": 6639,
-      "below_threshold_percent": 34.83958427474017,
+      "N": 6642,
+      "below_threshold_percent": 34.838903944595,
       "outside_plot": 0
     },
     {
@@ -23,9 +23,9 @@
       "outside_plot": 0
     }
   ],
-  "source_sha256": "e8582849a85563e564939f14cb8be02599830a8ae3c58fcc65d3ca09b76bcfc4",
-  "svg_sha256": "277c152815d6babcbc1ff9f899853fc2b4b019998daa62222a96394806ab9e46",
-  "data_through_jst": "2026-12-25T06:37:36.220000",
+  "source_sha256": "5e2a64c69c8a912b5121782cebab4fa6c86692c4d0c420e7967987e41a69e676",
+  "svg_sha256": "eaf1aad525e1023a5847c5528a8b708b71e9495f325d10fd7a8066e8986df5c6",
+  "data_through_jst": "2026-12-27T08:42:52.820000",
   "references": [
     "https://doi.org/10.1002/jgrb.50179",
     "https://doi.org/10.1029/2018JB017120"
