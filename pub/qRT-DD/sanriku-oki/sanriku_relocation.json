@@ -1,11 +1,11 @@
 {
-  "window": 55,
-  "input_events": 16,
-  "latest_input_event": "2026122723254714",
-  "completed_at_jst": "2026-12-29T03:02:48.444949+09:00",
-  "displayed_events": 12962,
-  "displayed_new_events": 16,
-  "total_relocated_events": 14995,
+  "window": 57,
+  "input_events": 6,
+  "latest_input_event": "2026122916495992",
+  "completed_at_jst": "2026-12-31T03:22:06.337576+09:00",
+  "displayed_events": 12968,
+  "displayed_new_events": 2,
+  "total_relocated_events": 15011,
   "map_extent": [
     141.8,
     144.0,
@@ -526,9 +526,27 @@
         "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win55.out": "08382d8cd2dd12ae6618eface81a94dbc4067d5e7ea25b79aa5b1fa8329fd659",
         "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win55_M2.out": "06177cf93c0110e182885862f7341bb99c0130e62ce72b10caef63581817df19"
       }
+    },
+    {
+      "window": 56,
+      "input_events": 11,
+      "relocated_events": 11,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win56.out": "d4bfb499a744d17eb9bd9d543d095fbecea7971856e06efcb0d539dbc59c85a2",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win56_M2.out": "ae7ce99a4e8641b811353d088872f19c15abb077d586ab15d730d0d21f5d0f98"
+      }
+    },
+    {
+      "window": 57,
+      "input_events": 6,
+      "relocated_events": 5,
+      "sha256": {
+        "/home/keisuke/Analysis/qRT-DD/hypoDDY_M2_s-net/out/2026sanriku-oki/kiban3_win57.out": "0a305fe529e922503d08aaed5b171658d1e38449a37e3173761dbef2c3522d10",
+        "/home/keisuke/Analysis/qRT-DD/out/2026sanriku-oki/kiban3_win57_M2.out": "48b2e66e6bde52daee6bd22fd1ea783156a2ab7aa24e8d67aa0b607139c0e45d"
+      }
     }
   ],
-  "svg_sha256": "e2e072a3148b960d7255380f8dd8be51e55b719db437d57de76c7f6f2bc2013a",
+  "svg_sha256": "89b2e679d82c36d271688c7cf68f264583dde65f4b6473b86ea68bd9d6fded4e",
   "slip_overlays": {
     "source_figure": "/home/keisuke/Paper/2026/7.20260625sanriku-oki/pl-figureT34_intro.gmt",
     "units": "metres",
