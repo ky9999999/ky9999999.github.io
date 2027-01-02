@@ -5,15 +5,15 @@
   "parents": "full-history retained; period filtering for visualization only",
   "periods": [
     {
-      "period": "All years: 2003\u20132026",
-      "N": 11113,
-      "below_threshold_percent": 42.46378115720327,
+      "period": "All years: 2003\u20132027",
+      "N": 11114,
+      "below_threshold_percent": 42.45996041029333,
       "outside_plot": 0
     },
     {
       "period": "Excluding 2011\u20132012",
-      "N": 6644,
-      "below_threshold_percent": 34.828416616496085,
+      "N": 6645,
+      "below_threshold_percent": 34.82317531978932,
       "outside_plot": 0
     },
     {
@@ -23,9 +23,9 @@
       "outside_plot": 0
     }
   ],
-  "source_sha256": "9a17195e9ef3f833e0caf46b6acf38d35ac5bc791fd4772406fdd933e0825885",
-  "svg_sha256": "6f246a47d1bda51c244cb679e132070cdee8d8106fc9a8cd96960a3591772259",
-  "data_through_jst": "2026-12-31T16:20:38.020000",
+  "source_sha256": "5aa3385b36e4ea26c4f01f21869fd6755c87e188d780bdc7fd0761526c929d1a",
+  "svg_sha256": "2ad8b4097e2fb3b27ee97cce5ee0a981e939fe91630837db37b2f04fbcf37de9",
+  "data_through_jst": "2027-01-01T08:34:15.150000",
   "references": [
     "https://doi.org/10.1002/jgrb.50179",
     "https://doi.org/10.1029/2018JB017120"
